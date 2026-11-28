@@ -174,6 +174,26 @@ a{color:#6D28D9}a:hover{color:#4C1D95}
 <button type="button" class="demo-open">Ver ejemplo en vivo →</button>
 </article>
 
+<article class="tile" data-demo="matematicas" style="background:#E0F2FE;border:3px solid #1E1B4B;border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:14px">
+<div style="height:150px;border-radius:18px;background:#FFFFFF;border:2px solid #7DD3FC;display:flex;align-items:center;justify-content:center;gap:14px;position:relative;overflow:hidden">
+<span class="flt" style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:46px;color:#1E1B4B">12 <span style="color:#F472B6">÷</span> 3</span>
+<span class="pls" style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:46px;background:#A3E635;border:3px solid #1E1B4B;border-radius:14px;padding:0 12px">4</span>
+<span class="twk" style="position:absolute;left:18px;bottom:14px;width:18px;height:18px;border-radius:50%;background:#F472B6;border:2px solid #1E1B4B"></span>
+<span class="twk" style="position:absolute;right:22px;top:16px;width:14px;height:14px;border-radius:50%;background:#FDE047;border:2px solid #1E1B4B;animation-delay:-.7s"></span>
+</div>
+<h3 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:26px">Tareas de matemática</h3>
+<p style="margin:0;color:#0C4A6E">Aprender a dividir es fácil: reparte caramelos, resuelve paso a paso como en el cuaderno y practica ganando estrellas.</p>
+<button type="button" class="demo-open">Ver ejemplo en vivo →</button>
+</article>
+<article class="tile" data-demo="bodega" style="background:#FEF9C3;border:3px solid #1E1B4B;border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:14px">
+<div style="height:150px;border-radius:18px;background:#1E1B4B;display:flex;align-items:center;justify-content:center;gap:16px;padding:16px;box-sizing:border-box">
+<div style="display:grid;grid-template-columns:repeat(3,30px);gap:6px"><span class="twk" style="height:30px;border-radius:8px;background:#FDE047"></span><span style="height:30px;border-radius:8px;background:#F472B6"></span><span style="height:30px;border-radius:8px;background:#38BDF8"></span><span style="height:30px;border-radius:8px;background:#A3E635"></span><span class="twk" style="height:30px;border-radius:8px;background:#FB923C;animation-delay:-.9s"></span><span style="height:30px;border-radius:8px;background:#FFFFFF"></span></div>
+<div class="flt" style="background:#FFFFFF;border-radius:12px;padding:10px 14px;font-family:monospace;font-size:13px;line-height:1.5;color:#1E1B4B">TOTAL $8,30<br><b>Bs 415,00</b><br><span style="color:#15803D">✔ Pagado</span></div>
+</div>
+<h3 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:26px">Apps para bodegas</h3>
+<p style="margin:0;color:#713F12">Punto de venta en $ y Bs, inventario con alertas, fiado digital con recordatorios y reporte diario. Para bodegas, abastos, licorerías y minimarkets.</p>
+<button type="button" class="demo-open">Ver ejemplo en vivo →</button>
+</article>
 <article class="tile" data-demo="tiktok" style="background: #EDE9FE; border: 3px solid #1E1B4B; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; gap: 14px">
 <div style="height: 150px; display: flex; justify-content: center">
 <div style="width: 92px; height: 150px; border-radius: 18px; border: 4px solid #1E1B4B; background: #1E1B4B; overflow: hidden; box-sizing: border-box">
@@ -324,86 +344,206 @@ a{color:#6D28D9}a:hover{color:#4C1D95}
 </div>
 </footer>
 </div>
-<div id="ov" hidden style="position:fixed;inset:0;background:rgba(30,27,75,.6);z-index:50;display:flex;align-items:flex-start;justify-content:center;padding:4vh 14px;overflow-y:auto">
-<div role="dialog" aria-modal="true" aria-labelledby="mt" style="background:#FFFFFF;color:#1E1B4B;border:3px solid #1E1B4B;border-radius:28px;box-shadow:8px 8px 0 #1E1B4B;max-width:760px;width:100%;padding:28px;position:relative">
-<button id="mx" aria-label="Cerrar" class="btn" style="position:absolute;right:16px;top:16px;width:44px;height:44px;padding:0;background:#F5F3FF">✕</button>
-<div id="mtag" style="display:inline-block;background:#A3E635;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px">EJEMPLO EN VIVO</div>
-<h2 id="mt" style="margin:12px 0 6px;font-family:'Bricolage Grotesque',sans-serif;font-size:32px;line-height:1.05;padding-right:50px"></h2>
-<p id="ms" style="margin:0 0 18px;color:#4338CA"></p>
-<div id="mb"></div>
-<div style="margin-top:22px;padding-top:18px;border-top:2px dashed #DDD6FE;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
-<span style="font-weight:500">¿Te gustaría tener esta app con tu marca?</span>
+<div id="ov" hidden style="position:fixed;inset:0;background:rgba(30,27,75,.65);z-index:50;align-items:flex-start;justify-content:center;padding:3vh 12px;overflow-y:auto">
+<div role="dialog" aria-modal="true" aria-labelledby="mt" style="background:#FFFFFF;color:#1E1B4B;border:3px solid #1E1B4B;border-radius:28px;box-shadow:8px 8px 0 #1E1B4B;max-width:880px;width:100%;overflow:hidden;position:relative">
+<div id="mh" style="padding:24px 28px 20px;background:#A3E635;border-bottom:3px solid #1E1B4B">
+<button id="mx" aria-label="Cerrar" class="btn" style="position:absolute;right:16px;top:16px;width:44px;height:44px;padding:0">✕</button>
+<div style="display:inline-block;background:#1E1B4B;color:#FFFFFF;font-weight:700;font-size:12px;padding:4px 12px;border-radius:999px">DEMO INTERACTIVA</div>
+<h2 id="mt" style="margin:10px 0 4px;font-family:'Bricolage Grotesque',sans-serif;font-size:34px;line-height:1.05;padding-right:50px"></h2>
+<p id="ms" style="margin:0;font-weight:500"></p>
+</div>
+<div id="mb" style="padding:24px 28px"></div>
+<div style="padding:18px 28px 24px;border-top:2px dashed #DDD6FE;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#FAFAFF">
+<span style="font-weight:500">¿Quieres esta app con tu marca, para tu escuela o negocio?</span>
 <a id="mcta" target="_blank" rel="noopener" style="background:#6D28D9;color:#FFFFFF;padding:14px 22px;border-radius:14px;font-weight:700;text-decoration:none;box-shadow:4px 4px 0 #1E1B4B">Lo quiero · WhatsApp</a>
 </div>
 </div>
 </div>
 <style>
-.btn{font:inherit;font-weight:700;border:3px solid #1E1B4B;border-radius:14px;background:#FFFFFF;color:#1E1B4B;padding:10px 16px;cursor:pointer;min-height:44px}
-.btn:hover{background:#ECFCCB}.btn:focus-visible,.demo-open:focus-visible{outline:3px solid #6D28D9;outline-offset:3px}
-.btn.ok{background:#A3E635}.btn.bad{background:#FBCFE8}
+.btn{font:inherit;font-weight:700;border:3px solid #1E1B4B;border-radius:14px;background:#FFFFFF;color:#1E1B4B;padding:10px 16px;cursor:pointer;min-height:44px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px);background:#ECFCCB}.btn:active{transform:translateY(1px)}
+.btn:focus-visible,.demo-open:focus-visible,.tab:focus-visible{outline:3px solid #6D28D9;outline-offset:3px}
+.btn.ok{background:#A3E635}.btn.bad{background:#FBCFE8}.btn.pri{background:#6D28D9;color:#FFFFFF}
 .demo-open{margin-top:auto;align-self:flex-start;font:inherit;font-weight:700;font-size:15px;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;background:#A3E635;color:#1E1B4B;min-height:44px}
 .tile[data-demo]{cursor:pointer}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;background:#F5F3FF;padding:6px;border-radius:18px}
+.tab{font:inherit;font-weight:700;border:0;border-radius:12px;padding:10px 16px;cursor:pointer;background:transparent;color:#4338CA;min-height:44px}
+.tab[aria-selected=true]{background:#1E1B4B;color:#FFFFFF}
+#pg .tab[aria-selected=true]{background:#A3E635;color:#1E1B4B!important;border-color:#A3E635!important}
 .chip{background:#EDE9FE;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500}
-.post{border:3px solid #1E1B4B;border-radius:12px;aspect-ratio:3/4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;gap:8px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;line-height:1.05}
-.inp{font:inherit;font-size:16px;border:3px solid #1E1B4B;border-radius:12px;padding:10px 12px;min-height:44px}
-.cal td,.cal th{padding:8px 10px;border-bottom:1px solid #EDE9FE;text-align:left;vertical-align:top}.cal th{font-size:13px;color:#4338CA}
-@keyframes fadein{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}.scene{animation:fadein .5s ease}
-@media (max-width:600px){.g3{grid-template-columns:1fr 1fr!important}}
+.post{border:3px solid #1E1B4B;border-radius:14px;aspect-ratio:3/4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;gap:8px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;line-height:1.05;box-shadow:4px 4px 0 #1E1B4B}
+.inp{font:inherit;font-size:18px;border:3px solid #1E1B4B;border-radius:12px;padding:10px 12px;min-height:48px;width:110px}
+.cal td,.cal th{padding:10px;border-bottom:1px solid #EDE9FE;text-align:left;vertical-align:top}.cal th{font-size:13px;color:#4338CA}
+.big{font-family:'Bricolage Grotesque',sans-serif;font-weight:800}
+.card3{perspective:600px;aspect-ratio:1;cursor:pointer;border:0;background:none;padding:0;font:inherit}
+.card3 .in{position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.card3.on .in{transform:rotateY(180deg)}
+.card3 .f,.card3 .b{position:absolute;inset:0;backface-visibility:hidden;border:3px solid #1E1B4B;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:24px}
+.card3 .f{background:#6D28D9;color:#A3E635}.card3 .b{background:#FFFFFF;transform:rotateY(180deg)}
+.card3.done .b{background:#A3E635}
+.candy{width:22px;height:22px;border-radius:50%;border:2px solid #1E1B4B;animation:pop .35s both}
+@keyframes pop{from{transform:scale(0)}70%{transform:scale(1.25)}to{transform:scale(1)}}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.scene{animation:fadein .45s ease}
+.dg{width:44px;height:56px;display:flex;align-items:center;justify-content:center;border-radius:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:34px;transition:background .3s}
+.qd{width:44px;height:50px;display:flex;align-items:center;justify-content:center;border-radius:10px;border:3px dashed #A78BFA;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px}
+.qd.fill{border-style:solid;border-color:#1E1B4B;background:#A3E635}
+@media (max-width:600px){.g3{grid-template-columns:1fr 1fr!important}#mt{font-size:26px!important}.dg{width:34px;font-size:26px}.qd{width:34px;font-size:24px}}
 </style>
 <script>
 {
 const WA='https://wa.me/584249592166?text=';
-const ov=document.getElementById('ov'),mt=document.getElementById('mt'),ms=document.getElementById('ms'),mb=document.getElementById('mb'),cta=document.getElementById('mcta');
-let timer=null,last=null;
-const stop=()=>{if(timer){clearInterval(timer);clearTimeout(timer);timer=null}try{speechSynthesis.cancel()}catch(e){}};
-const close=()=>{stop();ov.hidden=true;document.body.style.overflow='';if(last)last.focus()};
-document.getElementById('mx').onclick=close;
+const $=id=>document.getElementById(id);
+const ov=$('ov'),mt=$('mt'),ms=$('ms'),mb=$('mb'),mh=$('mh'),cta=$('mcta');
+let timers=[],last=null;
+const later=(f,ms)=>{const t=setTimeout(f,ms);timers.push(t);return t};
+const every=(f,ms)=>{const t=setInterval(f,ms);timers.push(t);return t};
+const stop=()=>{timers.forEach(t=>{clearInterval(t);clearTimeout(t)});timers=[];try{speechSynthesis.cancel()}catch(e){}};
+const close=()=>{stop();ov.hidden=true;ov.style.display='none';document.body.style.overflow='';if(last)last.focus()};
+$('mx').onclick=close;
 ov.addEventListener('click',e=>{if(e.target===ov)close()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)close()});
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const tabs=(list)=>{mb.innerHTML='<div class="tabs" role="tablist">'+list.map((t,i)=>'<button class="tab" role="tab" data-i="'+i+'" aria-selected="'+(i===0)+'">'+t[0]+'</button>').join('')+'</div><div id="tb"></div>';
+const go=i=>{stop();mb.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',+b.dataset.i===i));const tb=$('tb');tb.className='scene';tb.innerHTML='';list[i][1](tb)};
+mb.querySelectorAll('.tab').forEach(b=>b.onclick=()=>go(+b.dataset.i));go(0)};
+const stars=(n,of)=>'<span style="color:#EAB308;font-size:26px;letter-spacing:2px" aria-label="'+n+' de '+of+' estrellas">'+'★'.repeat(n)+'<span style="color:#DDD6FE">'+'★'.repeat(of-n)+'</span></span>';
+
+/* ---------- JUEGOS ---------- */
+const trivia=el=>{
+const Q=[['¿Cuál es la capital de Venezuela?',['Maracaibo','Caracas','Valencia','Mérida'],1],['¿Cuál es el árbol nacional de Venezuela?',['El Araguaney','El Samán','La Ceiba','El Apamate'],0],['¿Cuál es el salto de agua más alto del mundo?',['Niágara','Salto Ángel','Iguazú','Victoria'],1],['¿Cuál es el ave nacional de Venezuela?',['El Cardenal','La Guacamaya','El Turpial','El Colibrí'],2],['¿Cuántos lados tiene un hexágono?',['5','6','7','8'],1]];
+let i=0,p=0;
+const draw=()=>{if(i>=Q.length){el.innerHTML='<div class="scene" style="text-align:center;padding:28px;background:#1E1B4B;color:#FFFFFF;border-radius:22px"><div class="big" style="font-size:56px;color:#A3E635">'+p+'/'+Q.length+'</div>'+stars(p,Q.length)+'<p style="margin:10px 0 18px">'+(p>=4?'¡Eres un genio! 🏆':p>=2?'¡Muy bien, sigue practicando!':'¡Inténtalo otra vez, tú puedes!')+'</p><button class="btn" id="again">Jugar otra vez</button></div>';$('again').onclick=()=>{i=0;p=0;draw()};return}
+const q=Q[i],L=['A','B','C','D'];
+el.innerHTML='<div class="scene"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-weight:700"><span>Pregunta '+(i+1)+' de '+Q.length+'</span>'+stars(p,Q.length)+'</div><div style="height:10px;background:#EDE9FE;border-radius:5px;margin-bottom:18px"><div style="height:10px;border-radius:5px;background:#6D28D9;width:'+(i/Q.length*100)+'%;transition:width .4s"></div></div><div style="background:#1E1B4B;color:#FFFFFF;border-radius:20px;padding:22px;margin-bottom:14px"><h3 class="big" style="margin:0;font-size:26px;line-height:1.15">'+q[0]+'</h3></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px" id="ops">'+q[1].map((o,k)=>'<button class="btn" data-k="'+k+'" style="text-align:left;display:flex;gap:12px;align-items:center"><span style="width:30px;height:30px;border-radius:8px;background:#EDE9FE;display:flex;align-items:center;justify-content:center;flex:none">'+L[k]+'</span>'+o+'</button>').join('')+'</div><p id="fb" style="min-height:24px;margin:12px 0 0;font-weight:700"></p></div>';
+el.querySelectorAll('#ops button').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;el.querySelectorAll('#ops button').forEach(x=>{x.disabled=true;if(+x.dataset.k===q[2])x.classList.add('ok')});if(k===q[2]){p++;$('fb').textContent='¡Correcto! 🎉'}else{b.classList.add('bad');$('fb').textContent='Casi… la respuesta era: '+q[1][q[2]]}later(()=>{i++;draw()},1300)})};
+draw()};
+const memoria=el=>{
+const P=[['3×4','12'],['18÷3','6'],['7+8','15'],['9×3','27'],['20÷4','5'],['6×7','42']];
+const cards=shuf(P.flatMap((p,i)=>[{v:p[0],k:i},{v:p[1],k:i}]));
+let open=[],done=0,moves=0,lock=false;
+el.innerHTML='<p style="margin:0 0 12px">Encuentra las parejas: cada operación con su resultado.</p><div style="display:flex;justify-content:space-between;font-weight:700;margin-bottom:12px"><span id="mv">Movimientos: 0</span><span id="pr">Parejas: 0/6</span></div><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:520px;margin:0 auto" id="mg">'+cards.map((c,i)=>'<button class="card3" data-i="'+i+'" aria-label="Carta '+(i+1)+'"><div class="in"><div class="f">?</div><div class="b">'+c.v+'</div></div></button>').join('')+'</div><div id="mw"></div>';
+el.querySelectorAll('.card3').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(lock||b.classList.contains('on'))return;b.classList.add('on');open.push(b);if(open.length===2){moves++;$('mv').textContent='Movimientos: '+moves;const [a,c]=open;if(cards[+a.dataset.i].k===cards[+c.dataset.i].k){a.classList.add('done');c.classList.add('done');open=[];done++;$('pr').textContent='Parejas: '+done+'/6';if(done===6)$('mw').innerHTML='<div class="scene" style="margin-top:16px;text-align:center;background:#A3E635;border:3px solid #1E1B4B;border-radius:18px;padding:16px;font-weight:700">¡Ganaste en '+moves+' movimientos! 🏆</div>'}else{lock=true;later(()=>{a.classList.remove('on');c.classList.remove('on');open=[];lock=false},900)}}})};
+const tablas=el=>{
+el.innerHTML='<div style="text-align:center;background:#1E1B4B;color:#FFFFFF;border-radius:22px;padding:30px"><div class="big" style="font-size:30px">Reto de tablas ⚡</div><p style="color:#C7D2FE;margin:8px 0 18px">¿Cuántas multiplicaciones resuelves en 30 segundos?</p><button class="btn" id="st" style="background:#A3E635">¡Empezar!</button></div>';
+$('st').onclick=()=>{let t=30,pts=0,a,b;const nq=()=>{a=rnd(2,10);b=rnd(2,10);$('qq').textContent=a+' × '+b;$('ans').value='';$('ans').focus()};
+el.innerHTML='<div style="display:flex;justify-content:space-between;font-weight:700;margin-bottom:12px"><span id="tt">⏱ 30 s</span><span id="ps">Puntos: 0</span></div><div style="height:10px;background:#EDE9FE;border-radius:5px;margin-bottom:18px"><div id="tbar" style="height:10px;border-radius:5px;background:#F472B6;width:100%;transition:width 1s linear"></div></div><form id="tf" style="text-align:center;background:#F5F3FF;border-radius:22px;padding:26px"><div class="big" id="qq" style="font-size:64px;line-height:1"></div><div style="display:flex;gap:10px;justify-content:center;margin-top:18px"><input class="inp" id="ans" inputmode="numeric" aria-label="Tu respuesta" autocomplete="off"><button class="btn pri">OK</button></div><p id="tfb" style="min-height:24px;margin:12px 0 0;font-weight:700"></p></form>';
+$('tf').onsubmit=e=>{e.preventDefault();if(parseInt($('ans').value,10)===a*b){pts++;$('ps').textContent='Puntos: '+pts;$('tfb').textContent='¡Bien! ✔'}else{$('tfb').textContent=a+' × '+b+' = '+(a*b)}nq()};
+nq();every(()=>{t--;$('tt').textContent='⏱ '+t+' s';$('tbar').style.width=(t/30*100)+'%';if(t<=0){stop();el.innerHTML='<div class="scene" style="text-align:center;background:#A3E635;border:3px solid #1E1B4B;border-radius:22px;padding:30px"><div class="big" style="font-size:56px">'+pts+'</div><p style="font-weight:700;margin:4px 0 16px">respuestas correctas en 30 segundos</p><button class="btn" id="re">Intentar de nuevo</button></div>';$('re').onclick=()=>tablas(el)}},1000)}};
+
+/* ---------- MATEMÁTICAS ---------- */
+const COL=['#F472B6','#38BDF8','#FDE047','#A3E635','#FB923C','#A78BFA'];
+const caramelos=el=>{
+el.innerHTML='<p style="margin:0 0 14px">Dividir es <b>repartir en partes iguales</b>. Mueve los controles y mira cómo se reparten los caramelos.</p><div style="display:flex;flex-wrap:wrap;gap:20px;margin-bottom:16px"><label style="flex:1 1 220px;font-weight:700">Caramelos: <span id="cv"></span><input type="range" id="cr" min="1" max="30" value="14" style="width:100%;accent-color:#6D28D9;height:32px"></label><label style="flex:1 1 220px;font-weight:700">Niños: <span id="nv"></span><input type="range" id="nr" min="1" max="6" value="3" style="width:100%;accent-color:#F472B6;height:32px"></label></div><div id="kids" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px"></div><div id="left"></div><div id="res" style="margin-top:16px;background:#1E1B4B;color:#FFFFFF;border-radius:18px;padding:18px;text-align:center"></div>';
+const draw=()=>{const c=+$('cr').value,n=+$('nr').value,q=Math.floor(c/n),r=c%n;$('cv').textContent=c;$('nv').textContent=n;let d=0;
+$('kids').innerHTML=Array.from({length:n},(_,k)=>'<div style="background:#F5F3FF;border:3px solid #1E1B4B;border-radius:18px;padding:12px;text-align:center"><div style="font-weight:700;margin-bottom:8px">Niño '+(k+1)+'</div><div style="display:flex;flex-wrap:wrap;gap:5px;justify-content:center;min-height:24px">'+Array.from({length:q},()=>'<span class="candy" style="background:'+COL[k%6]+';animation-delay:'+((d++)*0.04)+'s"></span>').join('')+'</div><div class="big" style="font-size:22px;margin-top:6px">'+q+'</div></div>').join('');
+$('left').innerHTML=r?'<div style="margin-top:12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:700">Sobran: '+Array.from({length:r},()=>'<span class="candy" style="background:#FFFFFF"></span>').join('')+' ('+r+')</div>':'';
+$('res').innerHTML='<div class="big" style="font-size:40px"><span style="color:#A3E635">'+c+'</span> ÷ <span style="color:#F472B6">'+n+'</span> = '+q+(r?' <span style="font-size:24px;color:#FDE047">resto '+r+'</span>':'')+'</div><div style="color:#C7D2FE;margin-top:4px">Si repartes '+c+' caramelos entre '+n+' niño'+(n>1?'s':'')+', cada uno recibe '+q+(r?' y sobran '+r:' y no sobra ninguno')+'.</div>'};
+$('cr').oninput=draw;$('nr').oninput=draw;draw()};
+
+const pasos=el=>{
+el.innerHTML='<p style="margin:0 0 14px">Escribe una división y la resolvemos <b>paso a paso</b>, como en el cuaderno.</p><form id="df" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-bottom:18px"><label style="font-weight:700;display:flex;flex-direction:column;gap:4px">Dividendo<input class="inp" id="dv" value="846" inputmode="numeric" maxlength="5"></label><span class="big" style="font-size:34px;padding-bottom:6px">÷</span><label style="font-weight:700;display:flex;flex-direction:column;gap:4px">Divisor<input class="inp" id="ds" value="3" inputmode="numeric" maxlength="1" style="width:80px"></label><button class="btn pri">Resolver</button></form><div id="dz"></div>';
+const solve=()=>{stop();let N=String(parseInt($('dv').value,10)||0),d=parseInt($('ds').value,10)||0;
+if(d<1||d>9||+N<1){$('dz').innerHTML='<p style="font-weight:700;color:#BE185D">Usa un dividendo de 1 a 99999 y un divisor de 1 a 9.</p>';return}
+const S=[];let cur=0,started=false;
+for(let i=0;i<N.length;i++){cur=cur*10+(+N[i]);if(!started&&cur<d&&i<N.length-1)continue;started=true;const qd=Math.floor(cur/d),pr=qd*d,re=cur-pr;S.push({i,cur,qd,pr,re});cur=re}
+let k=-1;
+$('dz').innerHTML='<div style="display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start"><div style="display:flex;gap:0"><div style="padding:6px 12px 6px 0;display:flex;gap:4px" id="dd">'+[...N].map((c,i)=>'<span class="dg" data-i="'+i+'">'+c+'</span>').join('')+'</div><div style="border-left:4px solid #1E1B4B;padding-left:12px"><div class="dg" style="border-bottom:4px solid #1E1B4B;border-radius:0;width:auto;padding:0 8px">'+d+'</div><div style="display:flex;gap:4px;margin-top:8px" id="qq">'+S.map(()=>'<span class="qd"></span>').join('')+'</div></div></div><div style="flex:1 1 260px"><div style="font-weight:700;margin-bottom:6px">Tabla del '+d+':</div><div style="display:flex;flex-wrap:wrap;gap:6px" id="tb9">'+Array.from({length:9},(_,j)=>'<span class="chip" data-j="'+(j+1)+'" style="transition:background .3s">'+(j+1)+'×'+d+'='+((j+1)*d)+'</span>').join('')+'</div></div></div><div id="ex" class="scene" style="margin-top:18px;background:#F5F3FF;border-radius:18px;padding:18px;font-size:18px;min-height:90px"></div><div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap"><button class="btn" id="pv">← Anterior</button><button class="btn pri" id="nx">Siguiente paso →</button><button class="btn" id="au">▶ Automático</button></div>';
+const show=()=>{const ex=$('ex');ex.classList.remove('scene');void ex.offsetWidth;ex.classList.add('scene');
+document.querySelectorAll('#dd .dg').forEach(x=>{const i=+x.dataset.i;x.style.background=k>=0&&i<=S[k].i?(i===S[k].i?'#FDE047':'#EDE9FE'):'transparent'});
+document.querySelectorAll('#qq .qd').forEach((x,j)=>{if(j<=k){x.textContent=S[j].qd;x.classList.add('fill')}else{x.textContent='';x.classList.remove('fill')}});
+document.querySelectorAll('#tb9 .chip').forEach(x=>{x.style.background=k>=0&&+x.dataset.j===S[k].qd?'#A3E635':'#EDE9FE'});
+if(k<0){ex.innerHTML='Vamos a dividir <b>'+N+' ÷ '+d+'</b>. Pulsa <b>Siguiente paso</b> para empezar. 🚀';return}
+const s=S[k],nx=S[k+1];let h='<div style="font-weight:700;color:#6D28D9;margin-bottom:4px">Paso '+(k+1)+' de '+S.length+'</div>';
+h+='Miramos el número <b>'+s.cur+'</b>. ¿Cuántas veces cabe el <b>'+d+'</b> en '+s.cur+'? ';
+h+=s.qd===0?'<b>No cabe</b>, así que escribimos <b>0</b> en el resultado. ':'Cabe <b>'+s.qd+'</b> veces, porque '+s.qd+' × '+d+' = '+s.pr+'. Escribimos <b>'+s.qd+'</b> arriba. ';
+h+='Restamos: '+s.cur+' − '+s.pr+' = <b>'+s.re+'</b>. ';
+h+=nx?'Ahora <b>bajamos el '+N[nx.i]+'</b> y queda '+nx.cur+'.':'<div style="margin-top:10px;background:#A3E635;border:3px solid #1E1B4B;border-radius:14px;padding:12px;font-weight:700">¡Terminamos! '+N+' ÷ '+d+' = '+S.map(x=>x.qd).join('').replace(/^0+(?=\d)/,'')+(s.re?' y sobran '+s.re:' exacto')+' 🎉</div>';
+ex.innerHTML=h};
+$('nx').onclick=()=>{if(k<S.length-1){k++;show()}};$('pv').onclick=()=>{if(k>-1){k--;show()}};
+$('au').onclick=()=>{stop();k=-1;show();every(()=>{if(k<S.length-1){k++;show()}else stop()},2600)};
+show()};
+$('df').onsubmit=e=>{e.preventDefault();solve()};solve()};
+
+const practica=el=>{let n=0,ok=0;const T=5;
+const nq=()=>{if(n>=T){el.innerHTML='<div class="scene" style="text-align:center;background:#1E1B4B;color:#FFFFFF;border-radius:22px;padding:30px"><div class="big" style="font-size:30px;color:#A3E635">¡Práctica terminada!</div><div style="margin:10px 0">'+stars(ok,T)+'</div><p style="color:#C7D2FE">Acertaste '+ok+' de '+T+' divisiones.</p><button class="btn" id="re">Practicar otra vez</button></div>';$('re').onclick=()=>practica(el);return}
+const d=rnd(2,9),q=rnd(2,10),a=d*q;
+el.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:14px"><span>Ejercicio '+(n+1)+' de '+T+'</span>'+stars(ok,T)+'</div><form id="pf" class="scene" style="text-align:center;background:#F5F3FF;border-radius:22px;padding:26px"><div class="big" style="font-size:60px;line-height:1">'+a+' ÷ '+d+' = ?</div><div style="display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap"><input class="inp" id="pa" inputmode="numeric" aria-label="Tu respuesta" autocomplete="off"><button class="btn pri">Comprobar</button><button type="button" class="btn" id="hn">💡 Pista</button></div><p id="pfb" style="min-height:24px;margin:14px 0 0;font-weight:700"></p></form>';
+$('pa').focus();
+$('hn').onclick=()=>{$('pfb').innerHTML='Piensa: ¿qué número multiplicado por <b>'+d+'</b> da <b>'+a+'</b>? Repasa la tabla del '+d+'.'};
+$('pf').onsubmit=e=>{e.preventDefault();const v=parseInt($('pa').value,10);if(isNaN(v))return;$('pf').querySelectorAll('button,input').forEach(x=>x.disabled=true);
+if(v===q){ok++;$('pfb').innerHTML='<span style="color:#15803D">¡Excelente! ⭐ '+q+' × '+d+' = '+a+'</span>'}else{$('pfb').innerHTML='<span style="color:#BE185D">La respuesta es '+q+', porque '+q+' × '+d+' = '+a+'</span>'}n++;later(nq,1600)}};
+nq()};
+
+/* ---------- BODEGAS ---------- */
+const PROD=[['Harina de maíz 1 kg',1.20,'#FDE047'],['Arroz 1 kg',1.10,'#FFFFFF'],['Aceite 1 L',2.80,'#FB923C'],['Azúcar 1 kg',1.30,'#F5F3FF'],['Café 250 g',3.50,'#A16207'],['Refresco 2 L',2.00,'#F472B6'],['Pasta 1 kg',1.00,'#FDE68A'],['Huevos (30)',4.50,'#FED7AA'],['Queso 1 kg',6.00,'#FEF9C3'],['Jabón',0.90,'#BAE6FD'],['Pan',1.50,'#FCD34D'],['Leche 1 L',1.80,'#E0F2FE']];
+const f2=n=>n.toFixed(2).replace('.',',');
+const pos=el=>{let cart={},tasa=50,pago='Pago móvil';
+el.innerHTML='<div style="display:flex;flex-wrap:wrap;gap:18px"><div style="flex:999 1 340px"><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px" id="pp">'+PROD.map((p,i)=>'<button class="btn" data-i="'+i+'" style="display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:12px;text-align:left"><span style="width:26px;height:26px;border-radius:8px;border:2px solid #1E1B4B;background:'+p[2]+'"></span><span style="font-size:14px;line-height:1.2">'+p[0]+'</span><span style="color:#6D28D9">$'+f2(p[1])+'</span></button>').join('')+'</div></div><div style="flex:1 1 260px;background:#1E1B4B;color:#FFFFFF;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px"><div style="display:flex;justify-content:space-between;align-items:center"><strong>Venta actual</strong><label style="font-size:13px;color:#C7D2FE">Tasa Bs/$ <input id="tz" class="inp" inputmode="decimal" value="50" style="width:80px;font-size:15px;min-height:36px;padding:4px 8px"></label></div><div id="ct" style="flex:1;min-height:120px;font-size:15px"></div><div style="display:flex;flex-wrap:wrap;gap:6px" id="pg">'+['Pago móvil','Punto','Efectivo $'].map(x=>'<button class="tab" data-p="'+x+'" style="color:#FFFFFF;border:2px solid #4338CA;min-height:38px;padding:6px 10px;font-size:14px">'+x+'</button>').join('')+'</div><div id="tt2"></div><button class="btn" id="cb" style="background:#A3E635">Cobrar</button></div></div><p style="font-size:13px;color:#4338CA;margin:10px 0 0">Precios y tasa de ejemplo. En el sistema real la tasa se actualiza sola.</p><div id="tk"></div>';
+const draw=()=>{const items=Object.entries(cart);let sub=0;$('ct').innerHTML=items.length?items.map(([i,q])=>{const p=PROD[i];sub+=p[1]*q;return '<div style="display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #312E81"><span>'+q+' × '+p[0]+'</span><span style="white-space:nowrap">$'+f2(p[1]*q)+' <button class="rm" data-i="'+i+'" aria-label="Quitar" style="background:none;border:0;color:#F472B6;cursor:pointer;font-weight:700;font-size:16px">−</button></span></div>'}).join(''):'<p style="color:#A5B4FC;margin:0">Toca los productos para agregarlos.</p>';
+const igtf=pago==='Efectivo $'?sub*0.03:0,tot=sub+igtf;
+$('tt2').innerHTML='<div style="display:flex;justify-content:space-between;font-size:14px;color:#C7D2FE"><span>Subtotal</span><span>$'+f2(sub)+'</span></div>'+(igtf?'<div style="display:flex;justify-content:space-between;font-size:14px;color:#FDE047"><span>IGTF 3%</span><span>$'+f2(igtf)+'</span></div>':'')+'<div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:4px"><span class="big" style="font-size:28px;color:#A3E635">$'+f2(tot)+'</span><span style="font-weight:700">Bs '+f2(tot*tasa)+'</span></div>';
+el.querySelectorAll('#pg .tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.p===pago));
+el.querySelectorAll('.rm').forEach(b=>b.onclick=()=>{const i=b.dataset.i;cart[i]--;if(!cart[i])delete cart[i];draw()});return tot};
+el.querySelectorAll('#pp .btn').forEach(b=>b.onclick=()=>{const i=b.dataset.i;cart[i]=(cart[i]||0)+1;$('tk').innerHTML='';draw()});
+el.querySelectorAll('#pg .tab').forEach(b=>b.onclick=()=>{pago=b.dataset.p;draw()});
+$('tz').oninput=()=>{const v=parseFloat($('tz').value.replace(',','.'));tasa=isNaN(v)?0:v;draw()};
+$('cb').onclick=()=>{const tot=draw();if(!tot)return;$('tk').innerHTML='<div class="scene" style="margin-top:16px;background:#FFFFFF;border:3px dashed #1E1B4B;border-radius:12px;padding:16px;font-family:monospace;font-size:14px;max-width:320px">BODEGA DEMO<br>----------------------<br>'+Object.entries(cart).map(([i,q])=>q+' x '+PROD[i][0]+'  $'+f2(PROD[i][1]*q)).join('<br>')+'<br>----------------------<br>TOTAL: $'+f2(tot)+' / Bs '+f2(tot*tasa)+'<br>Pago: '+pago+'<br><br>✔ Venta registrada · stock actualizado</div>';cart={};draw()};
+draw()};
+const inventario=el=>{const S=PROD.slice(0,8).map((p,i)=>({n:p[0],s:[24,6,3,18,2,12,30,4][i],m:5}));
+el.innerHTML='<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:12px"><span id="al" style="font-weight:700"></span><button class="btn pri" id="sc">📷 Simular escaneo de venta</button></div><div style="overflow-x:auto;border:3px solid #1E1B4B;border-radius:18px"><table class="cal" style="width:100%;border-collapse:collapse;font-size:15px"><thead style="background:#F5F3FF"><tr><th>Producto</th><th style="text-align:right">Stock</th><th>Estado</th><th></th></tr></thead><tbody id="ib"></tbody></table></div>';
+const draw=()=>{const low=S.filter(x=>x.s<=x.m).length;$('al').innerHTML=low?'<span style="color:#BE185D">⚠ '+low+' productos por agotarse</span>':'<span style="color:#15803D">✔ Todo el stock está bien</span>';
+$('ib').innerHTML=S.map((x,i)=>'<tr style="background:'+(x.s<=x.m?'#FFF1F2':'transparent')+'"><td>'+x.n+'</td><td style="text-align:right;font-weight:700">'+x.s+'</td><td><span class="chip" style="white-space:nowrap;background:'+(x.s===0?'#FBCFE8':x.s<=x.m?'#FEF3C7':'#ECFCCB')+'">'+(x.s===0?'Agotado':x.s<=x.m?'Pedir pronto':'OK')+'</span></td><td><button class="btn" data-i="'+i+'" style="min-height:36px;padding:4px 10px;font-size:14px">+ Recibir 10</button></td></tr>').join('');
+$('ib').querySelectorAll('.btn').forEach(b=>b.onclick=()=>{S[+b.dataset.i].s+=10;draw()})};
+$('sc').onclick=()=>{const c=S.filter(x=>x.s>0);if(!c.length)return;const x=c[rnd(0,c.length-1)];x.s--;draw()};draw()};
+const fiado=el=>{const C=[{n:'Sra. Carmen',d:12.5},{n:'Luis (taller)',d:7.8},{n:'Vecino del 3B',d:23.0},{n:'Profe María',d:4.2}];
+el.innerHTML='<p style="margin:0 0 12px">El cuaderno del fiado, pero digital: nadie se olvida de lo que debe.</p><div id="fl" style="display:grid;gap:10px"></div><div id="msg"></div>';
+const draw=()=>{const tot=C.reduce((a,c)=>a+c.d,0);$('fl').innerHTML=C.map((c,i)=>'<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border:3px solid #1E1B4B;border-radius:16px;padding:12px 14px;background:'+(c.d?'#FFFFFF':'#ECFCCB')+'"><div><strong>'+c.n+'</strong><div style="color:#4338CA">Debe: <b>$'+f2(c.d)+'</b></div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-a="'+i+'" style="min-height:40px;padding:6px 12px;font-size:14px">Abonar $5</button><button class="btn pri" data-r="'+i+'" style="min-height:40px;padding:6px 12px;font-size:14px">Recordar por WhatsApp</button></div></div>').join('')+'<div style="text-align:right;font-weight:700">Total por cobrar: $'+f2(tot)+'</div>';
+$('fl').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const c=C[+b.dataset.a];c.d=Math.max(0,c.d-5);draw()});
+$('fl').querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const c=C[+b.dataset.r];$('msg').innerHTML='<div class="scene" style="margin-top:14px;max-width:360px;background:#DCF8C6;border-radius:14px 14px 4px 14px;padding:12px 14px;margin-left:auto;font-size:15px"><div style="font-size:12px;font-weight:700;color:#15803D">Mensaje automático</div>Hola '+c.n+' 👋, te escribimos de la bodega. Tu saldo pendiente es de <b>$'+f2(c.d)+'</b>. Puedes pagar por pago móvil y enviarnos la captura. ¡Gracias por tu preferencia!</div>'})};draw()};
+const reporte=el=>{const H=[['7 a. m.',18],['9 a. m.',42],['11 a. m.',35],['1 p. m.',28],['3 p. m.',22],['5 p. m.',55],['7 p. m.',61],['9 p. m.',19]];const mx=61,tot=H.reduce((a,h)=>a+h[1],0);
+el.innerHTML='<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px">'+[['Ventas del día','$'+tot],['Clientes atendidos','86'],['Más vendido','Harina de maíz'],['Por agotarse','3 productos']].map(k=>'<div style="background:#F5F3FF;border-radius:16px;padding:14px"><div style="font-size:13px;color:#4338CA;font-weight:700">'+k[0]+'</div><div class="big" style="font-size:26px">'+k[1]+'</div></div>').join('')+'</div><div style="font-weight:700;margin-bottom:8px">Ventas por hora ($)</div><div style="display:grid;gap:6px">'+H.map((h,i)=>'<div style="display:grid;grid-template-columns:70px 1fr 44px;gap:10px;align-items:center;font-size:14px"><span>'+h[0]+'</span><div style="background:#EDE9FE;border-radius:6px;height:22px"><div style="height:22px;border-radius:6px;background:'+(h[1]===mx?'#6D28D9':'#A78BFA')+';width:0;transition:width .8s '+(i*0.08)+'s" data-w="'+(h[1]/mx*100)+'"></div></div><span style="text-align:right;font-weight:700">'+h[1]+'</span></div>').join('')+'</div><p style="font-size:13px;color:#4338CA;margin:12px 0 0">Datos de ejemplo. Este resumen le llega al dueño por WhatsApp cada noche.</p>';
+later(()=>el.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%'),50)};
 
 const D={
-juegos:{t:'Fábrica de juegos',s:'La IA creó esta trivia a partir de la idea «preguntas de Venezuela para 5.º grado». ¡Juégala!',run(){
-const Q=[['¿Cuál es la capital de Venezuela?',['Maracaibo','Caracas','Valencia'],1],['¿Cuál es el árbol nacional de Venezuela?',['El Araguaney','El Samán','La Ceiba'],0],['¿Cuál es el salto de agua más alto del mundo?',['Cataratas del Niágara','Salto Ángel','Cataratas del Iguazú'],1],['¿Cuál es el ave nacional de Venezuela?',['El Turpial','El Cardenal','La Guacamaya'],0]];
-let i=0,p=0;
-const draw=()=>{if(i>=Q.length){mb.innerHTML='<div style="text-align:center;padding:20px;background:#ECFCCB;border-radius:18px"><div style="font-family:Bricolage Grotesque,sans-serif;font-weight:800;font-size:40px">'+p+' / '+Q.length+'</div><p>¡Juego terminado! La IA también puede crear: memoria, sopa de letras, ahorcado, rompecabezas y más.</p><button class="btn" id="again">Jugar otra vez</button></div>';document.getElementById('again').onclick=()=>{i=0;p=0;draw()};return}
-const q=Q[i];mb.innerHTML='<div style="display:flex;justify-content:space-between;font-weight:700;margin-bottom:10px"><span>Pregunta '+(i+1)+' de '+Q.length+'</span><span>Puntos: '+p+'</span></div><div style="height:8px;background:#EDE9FE;border-radius:4px;margin-bottom:16px"><div style="height:8px;border-radius:4px;background:#A3E635;width:'+(i/Q.length*100)+'%"></div></div><h3 style="margin:0 0 14px;font-size:22px">'+q[0]+'</h3><div style="display:grid;gap:10px" id="ops">'+q[1].map((o,k)=>'<button class="btn" data-k="'+k+'" style="text-align:left">'+o+'</button>').join('')+'</div>';
-mb.querySelectorAll('#ops button').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;mb.querySelectorAll('#ops button').forEach(x=>{x.disabled=true;if(+x.dataset.k===q[2])x.classList.add('ok')});if(k===q[2])p++;else b.classList.add('bad');timer=setTimeout(()=>{i++;draw()},1100)})};
-draw()}},
-articulos:{t:'Escritor de artículos',s:'Elige un tema y mira cómo la IA escribe el artículo.',run(){
-const A={'Restaurante':['5 razones para probar nuestro pabellón esta semana','En nuestro restaurante cocinamos como en casa: caraotas negras, carne mechada jugosa, arroz blanco y tajadas bien doradas. Cada plato se prepara al momento con ingredientes frescos del mercado local. Este fin de semana, si vienes en familia, el postre va por la casa. Haz tu pedido por WhatsApp y te lo llevamos caliente a tu puerta.'],'Tarea escolar':['El ciclo del agua explicado fácil','El agua de ríos y mares se calienta con el sol y sube al cielo como vapor: eso es la evaporación. Allá arriba se enfría y forma nubes, que es la condensación. Cuando las nubes pesan mucho, cae la lluvia, llamada precipitación. El agua vuelve a los ríos y al mar, y el ciclo empieza de nuevo. ¡Gracias a este ciclo siempre tenemos agua!'],'Tienda en Instagram':['Nueva colección: comodidad para todo el día','Llegaron las nuevas sandalias para dama en cuatro colores. Son livianas, con plantilla acolchada y perfectas para el trabajo o un paseo. Tallas del 35 al 40. Escríbenos por mensaje directo y te mostramos fotos reales. ¡Las primeras 10 compras llevan envío gratis!']};
-mb.innerHTML='<div class="chips" id="tp" style="margin-bottom:14px">'+Object.keys(A).map(k=>'<button class="btn" data-k="'+k+'">'+k+'</button>').join('')+'</div><article style="background:#FFEDD5;border-radius:18px;padding:20px;min-height:200px"><h3 id="ah" style="margin:0 0 10px;font-family:Bricolage Grotesque,sans-serif;font-size:24px">Elige un tema arriba</h3><p id="ab" style="margin:0;white-space:pre-line"></p></article>';
-const go=k=>{stop();document.getElementById('ah').textContent=A[k][0];const ab=document.getElementById('ab'),txt=A[k][1];let n=0;ab.textContent='';timer=setInterval(()=>{n+=3;ab.textContent=txt.slice(0,n)+(n<txt.length?'▌':'');if(n>=txt.length){clearInterval(timer);timer=null}},25)};
-mb.querySelectorAll('#tp button').forEach(b=>b.onclick=()=>go(b.dataset.k));go('Restaurante')}},
-carteleras:{t:'Creador de carteleras',s:'Modelos que la IA genera listos para imprimir o publicar.',run(){
+bodega:{c:'#A3E635',t:'Apps para bodegas',s:'Todo lo que una bodega necesita: vender en $ y Bs, controlar el inventario, cobrar el fiado y ver el reporte del día.',run(){tabs([['🛒 Punto de venta',pos],['📦 Inventario',inventario],['📒 Fiado digital',fiado],['📊 Reporte del día',reporte]])}},
+juegos:{c:'#FDE047',t:'Fábrica de juegos',s:'Tres juegos educativos creados por la IA. Elige uno y juega.',run(){tabs([['🧠 Trivia',trivia],['🃏 Memoria matemática',memoria],['⚡ Reto de tablas',tablas]])}},
+matematicas:{c:'#38BDF8',t:'Tareas de matemática',s:'Dividir nunca fue tan fácil: repartir, resolver paso a paso y practicar.',run(){tabs([['🍬 Reparte caramelos',caramelos],['✏️ División paso a paso',pasos],['⭐ Practica y gana',practica]])}},
+articulos:{c:'#FB923C',t:'Escritor de artículos',s:'Elige un tema y mira cómo la IA escribe el artículo.',run(){
+const A={'Restaurante':['5 razones para probar nuestro pabellón esta semana','En nuestro restaurante cocinamos como en casa: caraotas negras, carne mechada jugosa, arroz blanco y tajadas bien doradas. Cada plato se prepara al momento con ingredientes frescos del mercado local. Este fin de semana, si vienes en familia, el postre va por la casa. Haz tu pedido por WhatsApp y te lo llevamos caliente a tu puerta.'],'Tarea escolar':['El ciclo del agua explicado fácil','El agua de ríos y mares se calienta con el sol y sube al cielo como vapor: eso es la evaporación. Allá arriba se enfría y forma nubes, que es la condensación. Cuando las nubes pesan mucho, cae la lluvia, llamada precipitación. El agua vuelve a los ríos y al mar, y el ciclo empieza de nuevo.'],'Tienda en Instagram':['Nueva colección: comodidad para todo el día','Llegaron las nuevas sandalias para dama en cuatro colores. Son livianas, con plantilla acolchada y perfectas para el trabajo o un paseo. Tallas del 35 al 40. Escríbenos por mensaje directo y te mostramos fotos reales. ¡Las primeras 10 compras llevan envío gratis!']};
+mb.innerHTML='<div class="tabs" id="tp">'+Object.keys(A).map(k=>'<button class="tab" data-k="'+k+'">'+k+'</button>').join('')+'</div><article style="background:#FFF7ED;border:3px solid #1E1B4B;border-radius:20px;padding:24px;min-height:220px;box-shadow:5px 5px 0 #FB923C"><div style="font-size:13px;font-weight:700;color:#C2410C">ARTÍCULO GENERADO · 1 MIN DE LECTURA</div><h3 id="ah" class="big" style="margin:6px 0 12px;font-size:28px;line-height:1.1"></h3><p id="ab" style="margin:0;font-size:17px"></p></article>';
+const go=k=>{stop();mb.querySelectorAll('#tp .tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));$('ah').textContent=A[k][0];const ab=$('ab'),txt=A[k][1];let n=0;ab.textContent='';every(()=>{n+=3;ab.textContent=txt.slice(0,n)+(n<txt.length?'▌':'');if(n>=txt.length)stop()},25)};
+mb.querySelectorAll('#tp .tab').forEach(b=>b.onclick=()=>go(b.dataset.k));go('Restaurante')}},
+carteleras:{c:'#F472B6',t:'Creador de carteleras',s:'Modelos que la IA genera listos para imprimir o publicar.',run(){
 const P=[['#ECFCCB','#166534','EFEMÉRIDE','¡Día del Árbol!','Último domingo de mayo','🌳'],['#FCE7F3','#9D174D','PROMOCIÓN','2x1 en pizzas','Solo viernes · 6 a 10 p. m.','🍕'],['#E0F2FE','#075985','ESCUELA','Feria de Ciencias','5.º y 6.º grado · Aula 3','🔬'],['#FEF3C7','#92400E','MENÚ DEL DÍA','Pabellón criollo','$5 · incluye jugo','🍛'],['#EDE9FE','#5B21B6','EVENTO','Navidad en familia','Gaitas · 20 de diciembre','🎄'],['#FFE4E6','#9F1239','AVISO','¡Abrimos los domingos!','8 a. m. a 2 p. m.','🛒']];
-mb.innerHTML='<div class="g3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">'+P.map(p=>'<div class="post" style="background:'+p[0]+';color:'+p[1]+'"><span style="font-family:DM Sans,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em">'+p[2]+'</span><span style="font-size:40px" aria-hidden="true">'+p[5]+'</span><span style="font-size:20px">'+p[3]+'</span><span style="font-family:DM Sans,sans-serif;font-weight:500;font-size:12px">'+p[4]+'</span></div>').join('')+'</div><p style="margin:12px 0 0;font-size:14px;color:#4338CA">Tamaños: carta, A4, historia de Instagram, post cuadrado y cartelera escolar grande.</p>'}},
-videos:{t:'Creador de videos',s:'Mini ejemplo: la IA convierte una idea en escenas con texto, voz y música.',run(){
+mb.innerHTML='<div class="g3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px">'+P.map(p=>'<div class="post" style="background:'+p[0]+';color:'+p[1]+'"><span style="font-family:DM Sans,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em">'+p[2]+'</span><span style="font-size:42px" aria-hidden="true">'+p[5]+'</span><span style="font-size:21px">'+p[3]+'</span><span style="font-family:DM Sans,sans-serif;font-weight:500;font-size:12px">'+p[4]+'</span></div>').join('')+'</div><p style="margin:14px 0 0;font-size:14px;color:#4338CA">Tamaños: carta, A4, historia de Instagram, post cuadrado y cartelera escolar grande.</p>'}},
+videos:{c:'#38BDF8',t:'Creador de videos',s:'La IA convierte una idea en escenas con texto, voz y música.',run(){
 const S=[['#1E1B4B','#A3E635','¿Tu negocio pierde clientes por no responder a tiempo?'],['#6D28D9','#FFFFFF','Un robot de WhatsApp responde en 2 segundos'],['#F472B6','#1E1B4B','Toma pedidos, envía precios y agenda citas'],['#A3E635','#1E1B4B','Escríbeme y te lo instalo esta semana']];
-mb.innerHTML='<div style="max-width:300px;margin:0 auto"><div id="stg" style="aspect-ratio:9/16;border-radius:22px;border:4px solid #1E1B4B;overflow:hidden;position:relative"></div><div style="height:8px;background:#EDE9FE;border-radius:4px;margin-top:10px"><div id="vb" style="height:8px;background:#6D28D9;border-radius:4px;width:0"></div></div><div style="display:flex;gap:10px;justify-content:center;margin-top:12px"><button class="btn" id="vp">Pausar</button><button class="btn" id="vr">Repetir</button></div></div>';
-let k=0,on=true;const stg=document.getElementById('stg'),vb=document.getElementById('vb');
+mb.innerHTML='<div style="max-width:300px;margin:0 auto"><div id="stg" style="aspect-ratio:9/16;border-radius:22px;border:4px solid #1E1B4B;overflow:hidden;position:relative;box-shadow:6px 6px 0 #38BDF8"></div><div style="height:8px;background:#EDE9FE;border-radius:4px;margin-top:12px"><div id="vb" style="height:8px;background:#6D28D9;border-radius:4px;width:0;transition:width .4s"></div></div><div style="display:flex;gap:10px;justify-content:center;margin-top:12px"><button class="btn" id="vp">Pausar</button><button class="btn" id="vr">Repetir</button></div></div>';
+let k=0,on=true;const stg=$('stg'),vb=$('vb');
 const show=()=>{const s=S[k];stg.innerHTML='<div class="scene" style="position:absolute;inset:0;background:'+s[0]+';color:'+s[1]+';display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-family:Bricolage Grotesque,sans-serif;font-weight:800;font-size:28px;line-height:1.1">'+s[2]+'</div><div style="position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:12px;color:'+s[1]+';opacity:.8">Escena '+(k+1)+' de '+S.length+'</div>';vb.style.width=((k+1)/S.length*100)+'%'};
-const play=()=>{stop();timer=setInterval(()=>{k=(k+1)%S.length;show()},2500)};
+const play=()=>{stop();every(()=>{k=(k+1)%S.length;show()},2500)};
 show();play();
-document.getElementById('vp').onclick=e=>{on=!on;e.target.textContent=on?'Pausar':'Reproducir';on?play():stop()};
-document.getElementById('vr').onclick=()=>{k=0;show();if(on)play()}}},
-cuentos:{t:'Cuentos y lecturas para niños',s:'Escribe el nombre del niño y la IA crea un cuento solo para él o ella.',run(){
-mb.innerHTML='<form id="cf" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px"><label style="display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px">Nombre<input class="inp" id="cn" value="Sofía" maxlength="20"></label><label style="display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px">Tema<select class="inp" id="ct"><option>el espacio</option><option>los dinosaurios</option><option>el mar</option></select></label><button class="btn" style="align-self:flex-end;background:#A3E635">Crear cuento</button></form><div id="cs"></div>';
-const T={'el espacio':['un cohete de cartón','la Luna','una estrella pequeñita que había perdido su brillo'],'los dinosaurios':['una máquina del tiempo','un valle lleno de helechos gigantes','un bebé triceratops que no encontraba a su mamá'],'el mar':['un submarino amarillo','un arrecife de colores','una tortuga que no sabía nadar']};
-const make=()=>{stop();const n=(document.getElementById('cn').value.trim()||'Sofía').replace(/[<>&"']/g,''),t=T[document.getElementById('ct').value];
+$('vp').onclick=e=>{on=!on;e.target.textContent=on?'Pausar':'Reproducir';on?play():stop()};
+$('vr').onclick=()=>{k=0;show();if(on)play()}}},
+cuentos:{c:'#A3E635',t:'Cuentos y lecturas para niños',s:'Escribe el nombre del niño y la IA crea un cuento solo para él o ella.',run(){
+mb.innerHTML='<form id="cf" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px"><label style="display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px">Nombre<input class="inp" id="cn" value="Sofía" maxlength="20" style="width:160px"></label><label style="display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px">Tema<select class="inp" id="ct" style="width:180px"><option>el espacio</option><option>los dinosaurios</option><option>el mar</option></select></label><button class="btn pri" style="align-self:flex-end">Crear cuento</button></form><div id="cs"></div>';
+const T={'el espacio':['un cohete de cartón','la Luna','una estrella pequeñita que había perdido su brillo','#1E1B4B','#FDE047'],'los dinosaurios':['una máquina del tiempo','un valle lleno de helechos gigantes','un bebé triceratops que no encontraba a su mamá','#14532D','#A3E635'],'el mar':['un submarino amarillo','un arrecife de colores','una tortuga que no sabía nadar','#075985','#38BDF8']};
+const make=()=>{stop();const n=($('cn').value.trim()||'Sofía').replace(/[<>&"']/g,''),t=T[$('ct').value];
 const story=n+' encontró '+t[0]+' en el patio de su casa. Se subió, contó hasta tres y ¡zuuum! Llegó a '+t[1]+'. Allí conoció a '+t[2]+'. '+n+' pensó un momento y dijo: «¡Yo te ayudo!». Juntos lo intentaron muchas veces, sin rendirse, hasta que lo lograron. Esa noche, '+n+' volvió a casa feliz, porque aprendió que ayudar a otros es la mejor aventura.';
-document.getElementById('cs').innerHTML='<article style="background:#ECFCCB;border-radius:18px;padding:20px"><h3 style="margin:0 0 8px;font-family:Bricolage Grotesque,sans-serif;font-size:24px">La gran aventura de '+n+'</h3><p style="margin:0 0 12px;font-size:17px">'+story+'</p><button class="btn" id="cl">🔊 Escuchar cuento</button></article><div style="margin-top:14px;background:#F5F3FF;border-radius:18px;padding:16px"><strong>Preguntas de comprensión</strong><ol style="margin:8px 0 0;padding-left:20px"><li>¿Qué encontró '+n+' en el patio?</li><li>¿A quién ayudó en su aventura?</li><li>¿Qué aprendió al final?</li></ol></div>';
-document.getElementById('cl').onclick=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(story);u.lang='es-ES';u.rate=.95;speechSynthesis.speak(u)}catch(e){}}};
-document.getElementById('cf').onsubmit=e=>{e.preventDefault();make()};make()}},
-tiktok:{t:'TikTok en piloto automático',s:'Así queda tu semana de contenido: la IA escribe el guion, crea el video y lo programa.',run(){
+$('cs').innerHTML='<article class="scene" style="background:'+t[3]+';color:#FFFFFF;border-radius:22px;padding:26px;box-shadow:6px 6px 0 '+t[4]+'"><div style="font-size:13px;font-weight:700;color:'+t[4]+'">CUENTO PERSONALIZADO</div><h3 class="big" style="margin:6px 0 10px;font-size:30px">La gran aventura de '+n+'</h3><p style="margin:0 0 16px;font-size:18px;line-height:1.6">'+story+'</p><button class="btn" id="cl">🔊 Escuchar cuento</button></article><div style="margin-top:16px;background:#F5F3FF;border-radius:18px;padding:18px"><strong>Preguntas de comprensión</strong><ol style="margin:8px 0 0;padding-left:20px"><li>¿Qué encontró '+n+' en el patio?</li><li>¿A quién ayudó en su aventura?</li><li>¿Qué aprendió al final?</li></ol></div>';
+$('cl').onclick=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(story);u.lang='es-ES';u.rate=.95;speechSynthesis.speak(u)}catch(e){}}};
+$('cf').onsubmit=e=>{e.preventDefault();make()};make()}},
+tiktok:{c:'#A78BFA',t:'TikTok en piloto automático',s:'La IA escribe el guion, crea el video y lo programa. Así queda tu semana.',run(){
 const W=[['Lun','7:00 p. m.','Antes y después: factura a mano vs. en 1 clic'],['Mar','12:30 p. m.','3 errores que hacen perder clientes por WhatsApp'],['Mié','7:00 p. m.','Mi robot atiende una bodega por un día'],['Jue','6:00 p. m.','Fórmula de Excel para la tasa del día'],['Vie','8:00 p. m.','Pregúntale al robot: respondo sus dudas'],['Sáb','11:00 a. m.','Tutorial corto: tu primer flujo en n8n'],['Dom','5:00 p. m.','Resumen de la semana y aviso del curso']];
-mb.innerHTML='<div style="overflow-x:auto"><table class="cal" style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr><th>Día</th><th>Hora</th><th>Video</th><th>Estado</th></tr></thead><tbody>'+W.map((w,i)=>'<tr><td style="font-weight:700">'+w[0]+'</td><td style="white-space:nowrap">'+w[1]+'</td><td>'+w[2]+'</td><td><span class="chip" style="background:'+(i<2?'#ECFCCB':'#EDE9FE')+';white-space:nowrap">'+(i<2?'✓ Publicado':'Programado')+'</span></td></tr>').join('')+'</tbody></table></div>'}}
+mb.innerHTML='<div style="overflow-x:auto;border:3px solid #1E1B4B;border-radius:18px"><table class="cal" style="width:100%;border-collapse:collapse;font-size:15px"><thead style="background:#F5F3FF"><tr><th>Día</th><th>Hora</th><th>Video</th><th>Estado</th></tr></thead><tbody>'+W.map((w,i)=>'<tr><td style="font-weight:700">'+w[0]+'</td><td style="white-space:nowrap">'+w[1]+'</td><td>'+w[2]+'</td><td><span class="chip" style="background:'+(i<2?'#ECFCCB':'#EDE9FE')+';white-space:nowrap">'+(i<2?'✓ Publicado':'Programado')+'</span></td></tr>').join('')+'</tbody></table></div>'}}
 };
-const open=(key,from)=>{const d=D[key];if(!d)return;last=from;stop();mt.textContent=d.t;ms.textContent=d.s;cta.href=WA+encodeURIComponent('Hola Anggie, vi el ejemplo de «'+d.t+'» en tu página y me interesa.');ov.hidden=false;ov.style.display='flex';document.body.style.overflow='hidden';d.run();document.getElementById('mx').focus()};
+const open=(key,from)=>{const d=D[key];if(!d)return;last=from;stop();mt.textContent=d.t;ms.textContent=d.s;mh.style.background=d.c;cta.href=WA+encodeURIComponent('Hola Anggie, vi la demo de «'+d.t+'» en tu página y me interesa.');ov.hidden=false;ov.style.display='flex';ov.scrollTop=0;document.body.style.overflow='hidden';d.run();$('mx').focus()};
 document.querySelectorAll('.tile[data-demo]').forEach(t=>{t.addEventListener('click',e=>{if(e.target.closest('a'))return;open(t.dataset.demo,t.querySelector('.demo-open'))})});
-const o=new MutationObserver(()=>{if(ov.hidden)ov.style.display='none'});o.observe(ov,{attributes:true,attributeFilter:['hidden']});ov.style.display='none';
+ov.style.display='none';
 }
 </script>
+
 
 </body>
 </html>
