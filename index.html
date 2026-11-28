@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anggie Alcedo · Robots IA</title>
+<meta name="description" content="Robots y apps de IA: juegos, artículos, carteleras, videos, cuentos para niños, WhatsApp, n8n y sistemas para negocios.">
+<meta property="og:title" content="Anggie Alcedo · Robots IA">
+<meta property="og:description" content="Robots y apps de IA: juegos, artículos, carteleras, videos, cuentos para niños, WhatsApp, n8n y sistemas para negocios.">
+
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F3FF}
+a{color:#6D28D9}a:hover{color:#4C1D95}
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes blk{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+@keyframes wav{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(24deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes typ{0%{width:0}60%,100%{width:23ch}}@keyframes cur{50%{border-color:transparent}}
+@keyframes bnc{0%,100%{transform:translateY(0)}50%{transform:translateY(-46px)}}
+@keyframes pls{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+@keyframes prg{from{width:0}to{width:100%}}
+@keyframes twk{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.2;transform:scale(.6)}}
+@keyframes scr{to{transform:translateY(-50%)}}
+.flt{animation:flt 4s ease-in-out infinite}.f2{animation:flt 5s ease-in-out -2s infinite}
+.blk{animation:blk 4s infinite;transform-box:fill-box;transform-origin:center}
+.wav{animation:wav 1.3s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.orb{animation:spin 24s linear infinite}.orbr{animation:spinr 24s linear infinite}
+.mq{display:flex;gap:40px;width:max-content;animation:mq 22s linear infinite}
+.typ{display:inline-block;overflow:hidden;white-space:nowrap;border-right:2px solid #1E1B4B;animation:typ 4s steps(23) infinite,cur .7s step-end infinite}
+.bnc{animation:bnc 1s cubic-bezier(.5,0,.5,1) infinite}.pls{animation:pls 1.6s ease-in-out infinite}
+.prg{animation:prg 4s linear infinite}.twk{animation:twk 1.8s ease-in-out infinite}.scr{animation:scr 8s linear infinite}
+.tile{transition:transform .25s}.tile:hover{transform:translateY(-8px) rotate(-1deg)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (max-width:600px){h1{font-size:46px!important}h2{font-size:34px!important}.hv{zoom:.68}}
+</style>
+
+</head>
+<body>
+<div style="background: #F5F3FF; color: #1E1B4B; font-family: 'DM Sans', sans-serif; font-size: 16px; line-height: 1.55; overflow: hidden">
+
+<nav style="max-width: 1240px; margin: 0 auto; padding: 22px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1E1B4B; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px">
+<span style="width: 42px; height: 42px; border-radius: 14px; background: #A3E635; border: 3px solid #1E1B4B; display: flex; align-items: center; justify-content: center; font-size: 18px">AA</span>Anggie Alcedo</a>
+<div style="display: flex; flex-wrap: wrap; gap: 22px; align-items: center; font-weight: 500">
+<a href="#lab" style="color: #1E1B4B; text-decoration: none">Laboratorio IA</a>
+<a href="#negocios" style="color: #1E1B4B; text-decoration: none">Negocios</a>
+<a href="#cursos2" style="color: #1E1B4B; text-decoration: none">Cursos</a>
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" style="background: #1E1B4B; color: #FFFFFF; padding: 11px 20px; border-radius: 999px; font-weight: 700; text-decoration: none">WhatsApp</a>
+</div>
+</nav>
+
+<section id="top" style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 80px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; line-height: .98; letter-spacing: -0.03em">Creo <span style="background: #A3E635; padding: 0 12px; border-radius: 16px; display: inline-block; transform: rotate(-2deg)">robots</span> que venden, enseñan y <span style="background: #F472B6; color: #FFFFFF; padding: 0 12px; border-radius: 16px; display: inline-block; transform: rotate(2deg)">crean</span> por ti.</h1>
+<p style="margin: 0; font-size: 20px; color: #4338CA; max-width: 560px">Agentes de WhatsApp, sistemas para tu negocio y apps de IA que generan juegos, artículos, carteleras, videos y cuentos para niños.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" style="background: #6D28D9; color: #FFFFFF; padding: 17px 28px; border-radius: 16px; font-weight: 700; font-size: 17px; text-decoration: none; box-shadow: 5px 5px 0 #1E1B4B">Quiero mi robot</a>
+<a href="#lab" style="background: #FFFFFF; color: #1E1B4B; border: 3px solid #1E1B4B; padding: 14px 26px; border-radius: 16px; font-weight: 700; font-size: 17px; text-decoration: none">Ver el laboratorio</a>
+</div>
+</div>
+<div class="hv" style="flex: 1 1 440px; min-width: 0; position: relative; height: 520px">
+<div style="position: absolute; left: 50%; top: 50%; width: 340px; height: 340px; margin: -170px 0 0 -170px; border-radius: 50%; background: #DDD6FE"></div>
+<div class="orb" style="position: absolute; left: 50%; top: 50%; width: 460px; height: 460px; margin: -230px 0 0 -230px; border-radius: 50%; border: 3px dashed #A78BFA">
+
+<div style="position: absolute; left: 50%; top: 0%; margin: -32px 0 0 -32px; width: 64px; height: 64px">
+<div class="orbr" style="width: 64px; height: 64px; border-radius: 20px; background: #FDE047; border: 3px solid #1E1B4B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; text-align: center; line-height: 1.1">Juegos</div>
+</div>
+
+<div style="position: absolute; left: 97.5%; top: 34.5%; margin: -32px 0 0 -32px; width: 64px; height: 64px">
+<div class="orbr" style="width: 64px; height: 64px; border-radius: 20px; background: #38BDF8; border: 3px solid #1E1B4B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; text-align: center; line-height: 1.1">Videos</div>
+</div>
+
+<div style="position: absolute; left: 79.4%; top: 90.5%; margin: -32px 0 0 -32px; width: 64px; height: 64px">
+<div class="orbr" style="width: 64px; height: 64px; border-radius: 20px; background: #A3E635; border: 3px solid #1E1B4B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; text-align: center; line-height: 1.1">Cuentos</div>
+</div>
+
+<div style="position: absolute; left: 20.6%; top: 90.5%; margin: -32px 0 0 -32px; width: 64px; height: 64px">
+<div class="orbr" style="width: 64px; height: 64px; border-radius: 20px; background: #F472B6; border: 3px solid #1E1B4B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; text-align: center; line-height: 1.1">Cartel</div>
+</div>
+
+<div style="position: absolute; left: 2.5%; top: 34.5%; margin: -32px 0 0 -32px; width: 64px; height: 64px">
+<div class="orbr" style="width: 64px; height: 64px; border-radius: 20px; background: #FFFFFF; border: 3px solid #1E1B4B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; text-align: center; line-height: 1.1">Textos</div>
+</div>
+
+</div>
+<svg class="flt" viewBox="0 0 240 280" width="270" height="315" role="img" aria-label="Robot sonriente saludando" style="position: absolute; left: 50%; top: 50%; margin: -165px 0 0 -135px">
+<g stroke="#1E1B4B" stroke-width="5" stroke-linejoin="round">
+<line x1="120" y1="24" x2="120" y2="46"/>
+<circle cx="120" cy="16" r="10" fill="#F472B6"/>
+<rect x="36" y="80" width="18" height="34" rx="9" fill="#A3E635"/><rect x="186" y="80" width="18" height="34" rx="9" fill="#A3E635"/>
+<rect x="50" y="45" width="140" height="100" rx="38" fill="#FFFFFF"/>
+<rect x="70" y="66" width="100" height="58" rx="24" fill="#1E1B4B"/>
+<rect x="34" y="168" width="24" height="60" rx="12" fill="#FFFFFF"/>
+<g class="wav"><rect x="182" y="106" width="24" height="64" rx="12" fill="#FFFFFF"/><circle cx="194" cy="100" r="15" fill="#A3E635"/></g>
+<rect x="60" y="155" width="120" height="90" rx="30" fill="#FFFFFF"/>
+<rect x="92" y="176" width="56" height="44" rx="14" fill="#6D28D9"/>
+<rect x="80" y="244" width="26" height="24" rx="9" fill="#A78BFA"/><rect x="134" y="244" width="26" height="24" rx="9" fill="#A78BFA"/>
+</g>
+<g class="blk"><circle cx="100" cy="92" r="10" fill="#A3E635"/><circle cx="140" cy="92" r="10" fill="#A3E635"/></g>
+<path d="M106 109 Q120 119 134 109" stroke="#A3E635" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M120 188 l4 8 9 1 -7 6 2 9 -8 -5 -8 5 2 -9 -7 -6 9 -1z" fill="#FDE047"/>
+</svg>
+<div class="f2" style="position: absolute; right: 0; top: 24px; background: #FFFFFF; border: 3px solid #1E1B4B; border-radius: 18px 18px 4px 18px; padding: 10px 14px; font-weight: 700; font-size: 14px; box-shadow: 4px 4px 0 #1E1B4B">¡Hola! ¿Qué creamos hoy?</div>
+</div>
+</section>
+
+<div style="background: #A3E635; border-top: 3px solid #1E1B4B; border-bottom: 3px solid #1E1B4B; padding: 16px 0; transform: rotate(-1.5deg); margin: 0 -40px">
+<div class="mq" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px">
+<span style="white-space: nowrap">Juegos ✺</span><span style="white-space: nowrap">Artículos ✺</span><span style="white-space: nowrap">Carteleras ✺</span><span style="white-space: nowrap">Videos ✺</span><span style="white-space: nowrap">Cuentos ✺</span><span style="white-space: nowrap">WhatsApp IA ✺</span><span style="white-space: nowrap">n8n ✺</span><span style="white-space: nowrap">Juegos ✺</span><span style="white-space: nowrap">Artículos ✺</span><span style="white-space: nowrap">Carteleras ✺</span><span style="white-space: nowrap">Videos ✺</span><span style="white-space: nowrap">Cuentos ✺</span><span style="white-space: nowrap">WhatsApp IA ✺</span><span style="white-space: nowrap">n8n ✺</span>
+</div>
+</div>
+
+<section id="lab" style="max-width: 1240px; margin: 0 auto; padding: 110px 24px 90px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 720px">
+<span style="align-self: flex-start; background: #1E1B4B; color: #A3E635; font-weight: 700; padding: 6px 14px; border-radius: 999px; font-size: 14px">LABORATORIO IA</span>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; line-height: 1.02; letter-spacing: -0.02em">Apps que crean en segundos lo que antes tomaba horas</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px">
+
+<article class="tile" data-demo="juegos" style="background: #1E1B4B; color: #FFFFFF; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 150px; border-radius: 18px; background: #312E81; position: relative; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 18px; box-sizing: border-box">
+<div style="position: absolute; left: 24px; top: 24px; display: grid; grid-template-columns: repeat(3, 18px); gap: 6px"><span style="height: 18px; border-radius: 5px; background: #F472B6"></span><span style="height: 18px; border-radius: 5px; background: #A3E635"></span><span style="height: 18px; border-radius: 5px; background: #38BDF8"></span><span style="height: 18px; border-radius: 5px; background: #FDE047"></span><span style="height: 18px; border-radius: 5px; background: #F472B6"></span><span style="height: 18px; border-radius: 5px; background: #A3E635"></span></div>
+<div class="bnc" style="width: 34px; height: 34px; border-radius: 50%; background: #FDE047; position: absolute; right: 70px; bottom: 30px"></div>
+<div style="width: 120px; height: 14px; border-radius: 8px; background: #A3E635"></div>
+</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px">Fábrica de juegos</h3>
+<p style="margin: 0; color: #C7D2FE">Escribe una idea y la IA crea un juego listo para jugar: trivia, memoria, sopa de letras o juegos de la materia del colegio.</p>
+<button type="button" class="demo-open">Ver ejemplo en vivo →</button>
+</article>
+
+<article class="tile" data-demo="articulos" style="background: #FFEDD5; border: 3px solid #1E1B4B; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 150px; border-radius: 18px; background: #FFFFFF; border: 2px solid #FDBA74; padding: 20px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px">
+<div style="height: 14px; width: 70%; border-radius: 6px; background: #FB923C"></div>
+<div style="height: 8px; width: 95%; border-radius: 4px; background: #FED7AA"></div><div style="height: 8px; width: 85%; border-radius: 4px; background: #FED7AA"></div>
+<div style="font-family: monospace; font-size: 14px; color: #1E1B4B"><span class="typ">La IA escribe por ti...</span></div>
+</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px">Escritor de artículos</h3>
+<p style="margin: 0; color: #7C2D12">Artículos para blogs, tareas, publicaciones de Instagram y descripciones de productos, con el tono que tú elijas.</p>
+<button type="button" class="demo-open">Ver ejemplo en vivo →</button>
+</article>
+
+<article class="tile" data-demo="carteleras" style="background: #FCE7F3; border: 3px solid #1E1B4B; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 150px; position: relative">
+<div style="position: absolute; left: 50%; top: 14px; width: 96px; height: 124px; margin-left: -120px; transform: rotate(-12deg); background: #38BDF8; border: 3px solid #1E1B4B; border-radius: 10px"></div>
+<div style="position: absolute; left: 50%; top: 14px; width: 96px; height: 124px; margin-left: 24px; transform: rotate(12deg); background: #A3E635; border: 3px solid #1E1B4B; border-radius: 10px"></div>
+<div class="flt" style="position: absolute; left: 50%; top: 4px; width: 104px; height: 134px; margin-left: -52px; background: #FFFFFF; border: 3px solid #1E1B4B; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px; text-align: center; line-height: 1.05; color: #DB2777">¡Día del<br>Árbol!<span style="width: 30px; height: 30px; border-radius: 50%; background: #A3E635"></span></div>
+</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px">Creador de carteleras</h3>
+<p style="margin: 0; color: #831843">Carteleras escolares, afiches y flyers listos para imprimir: efemérides, eventos, promociones y menús.</p>
+<button type="button" class="demo-open">Ver ejemplo en vivo →</button>
+</article>
+
+<article class="tile" data-demo="videos" style="background: #E0F2FE; border: 3px solid #1E1B4B; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 150px; border-radius: 18px; background: #0C4A6E; position: relative; display: flex; align-items: center; justify-content: center">
+<div class="pls" style="width: 62px; height: 62px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#0C4A6E"/></svg></div>
+<div style="position: absolute; left: 18px; right: 18px; bottom: 16px; height: 6px; border-radius: 3px; background: #075985"><div class="prg" style="height: 6px; border-radius: 3px; background: #38BDF8"></div></div>
+</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px">Creador de videos</h3>
+<p style="margin: 0; color: #0C4A6E">De una idea a un video con voz, imágenes y subtítulos. Para clases, promociones o redes sociales.</p>
+<button type="button" class="demo-open">Ver ejemplo en vivo →</button>
+</article>
+
+<article class="tile" data-demo="cuentos" style="background: #ECFCCB; border: 3px solid #1E1B4B; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 150px; position: relative; display: flex; align-items: center; justify-content: center">
+<svg width="170" height="110" viewBox="0 0 170 110" aria-hidden="true"><path d="M85 22 C60 6 30 8 8 16 V100 C30 92 60 92 85 106 C110 92 140 92 162 100 V16 C140 8 110 6 85 22Z" fill="#FFFFFF" stroke="#1E1B4B" stroke-width="4" stroke-linejoin="round"/><path d="M85 22 V106" stroke="#1E1B4B" stroke-width="4"/><path d="M24 40h44M24 56h40M24 72h44M102 40h44M102 56h36M102 72h44" stroke="#84CC16" stroke-width="5" stroke-linecap="round"/></svg>
+<span class="twk" style="position: absolute; left: 30px; top: 12px; color: #EAB308; font-size: 26px">★</span>
+<span class="twk" style="position: absolute; right: 34px; top: 22px; color: #F472B6; font-size: 20px; animation-delay: -.8s">★</span>
+<span class="twk" style="position: absolute; right: 60px; bottom: 4px; color: #6D28D9; font-size: 18px; animation-delay: -1.3s">★</span>
+</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px">Cuentos y lecturas para niños</h3>
+<p style="margin: 0; color: #365314">Cuentos con el nombre del niño, lecturas por edad con preguntas de comprensión y versión narrada en audio.</p>
+<button type="button" class="demo-open">Ver ejemplo en vivo →</button>
+</article>
+
+<article class="tile" data-demo="tiktok" style="background: #EDE9FE; border: 3px solid #1E1B4B; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 150px; display: flex; justify-content: center">
+<div style="width: 92px; height: 150px; border-radius: 18px; border: 4px solid #1E1B4B; background: #1E1B4B; overflow: hidden; box-sizing: border-box">
+<div class="scr" style="display: flex; flex-direction: column; gap: 4px; padding: 4px">
+<div style="height: 64px; border-radius: 10px; background: #F472B6; flex-shrink: 0"></div><div style="height: 64px; border-radius: 10px; background: #A3E635; flex-shrink: 0"></div><div style="height: 64px; border-radius: 10px; background: #38BDF8; flex-shrink: 0"></div><div style="height: 64px; border-radius: 10px; background: #FDE047; flex-shrink: 0"></div><div style="height: 64px; border-radius: 10px; background: #F472B6; flex-shrink: 0"></div><div style="height: 64px; border-radius: 10px; background: #A3E635; flex-shrink: 0"></div><div style="height: 64px; border-radius: 10px; background: #38BDF8; flex-shrink: 0"></div><div style="height: 64px; border-radius: 10px; background: #FDE047; flex-shrink: 0"></div>
+</div>
+</div>
+</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px">TikTok en piloto automático</h3>
+<p style="margin: 0; color: #4C1D95">Escribe tus temas en una hoja y el sistema crea y programa los videos de la semana.</p>
+<button type="button" class="demo-open">Ver ejemplo en vivo →</button>
+</article>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 0 24px 100px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 760px">
+<span style="align-self: flex-start; background: #F472B6; color: #1E1B4B; font-weight: 700; padding: 6px 14px; border-radius: 999px; font-size: 14px">OFICINA AUTOMÁTICA</span>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; line-height: 1.02; letter-spacing: -0.02em">Robots para el papeleo que nadie quiere hacer</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px">
+
+<div class="tile" style="background: #FFFFFF; border: 3px solid #1E1B4B; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 5px 5px 0 #A3E635">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Buscador de archivos</h3>
+<p style="margin: 0; color: #4338CA; font-size: 15px">Pide por WhatsApp «la factura de Pedro de octubre» y el robot te la envía.</p>
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20me%20interesa%20%C2%ABBuscador%20de%20archivos%C2%BB.%20%C2%BFMe%20das%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" style="margin-top:auto;font-weight:700;color:#6D28D9">Pedir información →</a>
+</div>
+
+<div class="tile" style="background: #FFFFFF; border: 3px solid #1E1B4B; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 5px 5px 0 #F472B6">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Convertidor de PDF</h3>
+<p style="margin: 0; color: #4338CA; font-size: 15px">PDF a Excel o Word, unir, comprimir y sacar texto de fotos, en automático.</p>
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20me%20interesa%20%C2%ABConvertidor%20de%20PDF%C2%BB.%20%C2%BFMe%20das%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" style="margin-top:auto;font-weight:700;color:#6D28D9">Pedir información →</a>
+</div>
+
+<div class="tile" style="background: #FFFFFF; border: 3px solid #1E1B4B; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 5px 5px 0 #38BDF8">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Excel inteligente</h3>
+<p style="margin: 0; color: #4338CA; font-size: 15px">Fórmulas que calculan tasa del día, IVA, IGTF, stock bajo, caja y nómina.</p>
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20me%20interesa%20%C2%ABExcel%20inteligente%C2%BB.%20%C2%BFMe%20das%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" style="margin-top:auto;font-weight:700;color:#6D28D9">Pedir información →</a>
+</div>
+
+<div class="tile" style="background: #FFFFFF; border: 3px solid #1E1B4B; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 5px 5px 0 #FDE047">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Lector de facturas con IA</h3>
+<p style="margin: 0; color: #4338CA; font-size: 15px">Envía la foto y se anota sola en tu libro de compras.</p>
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20me%20interesa%20%C2%ABLector%20de%20facturas%20con%20IA%C2%BB.%20%C2%BFMe%20das%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" style="margin-top:auto;font-weight:700;color:#6D28D9">Pedir información →</a>
+</div>
+
+<div class="tile" style="background: #FFFFFF; border: 3px solid #1E1B4B; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 5px 5px 0 #A3E635">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Cobranza automática</h3>
+<p style="margin: 0; color: #4338CA; font-size: 15px">Recordatorios amables por WhatsApp en $ y Bs, y control de pagos.</p>
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20me%20interesa%20%C2%ABCobranza%20autom%C3%A1tica%C2%BB.%20%C2%BFMe%20das%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" style="margin-top:auto;font-weight:700;color:#6D28D9">Pedir información →</a>
+</div>
+
+<div class="tile" style="background: #FFFFFF; border: 3px solid #1E1B4B; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 5px 5px 0 #F472B6">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Reporte diario al dueño</h3>
+<p style="margin: 0; color: #4338CA; font-size: 15px">Cada noche: ventas, lo más vendido y lo que se está agotando.</p>
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20me%20interesa%20%C2%ABReporte%20diario%20al%20due%C3%B1o%C2%BB.%20%C2%BFMe%20das%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" style="margin-top:auto;font-weight:700;color:#6D28D9">Pedir información →</a>
+</div>
+
+<div class="tile" style="background: #FFFFFF; border: 3px solid #1E1B4B; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 5px 5px 0 #38BDF8">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Agenda de citas</h3>
+<p style="margin: 0; color: #4338CA; font-size: 15px">Para pequeñas y grandes empresas: peluquerías, consultorios, talleres, clínicas y oficinas, con recordatorio automático.</p>
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20me%20interesa%20%C2%ABAgenda%20de%20citas%C2%BB.%20%C2%BFMe%20das%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" style="margin-top:auto;font-weight:700;color:#6D28D9">Pedir información →</a>
+</div>
+
+<div class="tile" style="background: #FFFFFF; border: 3px solid #1E1B4B; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 5px 5px 0 #FDE047">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Formularios a documentos</h3>
+<p style="margin: 0; color: #4338CA; font-size: 15px">Contratos, presupuestos y constancias en PDF al instante.</p>
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20me%20interesa%20%C2%ABFormularios%20a%20documentos%C2%BB.%20%C2%BFMe%20das%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" style="margin-top:auto;font-weight:700;color:#6D28D9">Pedir información →</a>
+</div>
+
+</div>
+</section>
+
+<section id="negocios"style="background: #1E1B4B; color: #FFFFFF; border-radius: 48px 48px 0 0">
+<div style="max-width: 1240px; margin: 0 auto; padding: 90px 24px; display: flex; flex-direction: column; gap: 36px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; line-height: 1.02; max-width: 760px">Y para tu negocio, sistemas que <span style="color: #A3E635">trabajan solos</span></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+
+<div class="tile" style="background: #312E81; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 14px; height: 14px; border-radius: 50%; background: #A3E635"></span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Agentes de WhatsApp con IA</h3>
+<p style="margin: 0; color: #C7D2FE; font-size: 15px">Atienden, venden y agendan 24/7.</p>
+</div>
+
+<div class="tile" style="background: #312E81; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 14px; height: 14px; border-radius: 50%; background: #F472B6"></span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Automatizaciones n8n</h3>
+<p style="margin: 0; color: #C7D2FE; font-size: 15px">Tus tareas repetitivas se hacen solas.</p>
+</div>
+
+<div class="tile" style="background: #312E81; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 14px; height: 14px; border-radius: 50%; background: #38BDF8"></span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Facturación con impresora fiscal</h3>
+<p style="margin: 0; color: #C7D2FE; font-size: 15px">SENIAT, IVA, IGTF y tasa del día.</p>
+</div>
+
+<div class="tile" style="background: #312E81; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 14px; height: 14px; border-radius: 50%; background: #FDE047"></span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Inventario y punto de venta</h3>
+<p style="margin: 0; color: #C7D2FE; font-size: 15px">Stock, cajas en red y ventas en tu celular.</p>
+</div>
+
+<div class="tile" style="background: #312E81; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 14px; height: 14px; border-radius: 50%; background: #A3E635"></span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Sistema de transporte</h3>
+<p style="margin: 0; color: #C7D2FE; font-size: 15px">Rutas, choferes, unidades y cobros.</p>
+</div>
+
+<div class="tile" style="background: #312E81; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 14px; height: 14px; border-radius: 50%; background: #F472B6"></span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Sistema administrativo</h3>
+<p style="margin: 0; color: #C7D2FE; font-size: 15px">Cuentas, gastos, caja y reportes.</p>
+</div>
+
+<div class="tile" style="background: #312E81; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 14px; height: 14px; border-radius: 50%; background: #38BDF8"></span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Sistema de RRHH</h3>
+<p style="margin: 0; color: #C7D2FE; font-size: 15px">Empleados, asistencia y nómina.</p>
+</div>
+
+<div class="tile" style="background: #312E81; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 14px; height: 14px; border-radius: 50%; background: #FDE047"></span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 21px">Páginas web</h3>
+<p style="margin: 0; color: #C7D2FE; font-size: 15px">Landing pages que convierten seguidores en clientes.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="cursos2" style="background: #1E1B4B">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 24px 90px">
+<div style="background: #A3E635; color: #1E1B4B; border-radius: 36px; padding: 48px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid #1E1B4B; background: #FFFFFF; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 13px; font-weight: 500; padding: 16px; box-sizing: border-box">Tu foto profesional aquí</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 44px; line-height: 1.02">¿Quieres crear tus propios robots? Te enseño.</h2>
+<p style="margin: 0; font-size: 17px">Cursos prácticos de agentes de WhatsApp, n8n, facturación fiscal con Python y páginas web. Desde cero, con soporte y certificado.</p>
+</div>
+<a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" style="background: #1E1B4B; color: #FFFFFF; padding: 18px 28px; border-radius: 16px; font-weight: 700; font-size: 17px; text-decoration: none">Ver próximos cursos</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #1E1B4B; color: #C7D2FE; border-top: 1px solid #312E81">
+<div style="max-width: 1240px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px">
+<span>© 2026 Ing. Anggie Alcedo · Laboratorio de robots</span>
+<div style="display: flex; gap: 20px"><a href="https://www.tiktok.com/@anggi.alcedo" style="color: #A3E635">TikTok</a><a href="https://www.instagram.com/alcedoanggi/" style="color: #A3E635">Instagram</a><a href="https://wa.me/584249592166?text=Hola%20Anggie%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n" style="color: #A3E635">WhatsApp</a></div>
+</div>
+</footer>
+</div>
+<div id="ov" hidden style="position:fixed;inset:0;background:rgba(30,27,75,.6);z-index:50;display:flex;align-items:flex-start;justify-content:center;padding:4vh 14px;overflow-y:auto">
+<div role="dialog" aria-modal="true" aria-labelledby="mt" style="background:#FFFFFF;color:#1E1B4B;border:3px solid #1E1B4B;border-radius:28px;box-shadow:8px 8px 0 #1E1B4B;max-width:760px;width:100%;padding:28px;position:relative">
+<button id="mx" aria-label="Cerrar" class="btn" style="position:absolute;right:16px;top:16px;width:44px;height:44px;padding:0;background:#F5F3FF">✕</button>
+<div id="mtag" style="display:inline-block;background:#A3E635;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px">EJEMPLO EN VIVO</div>
+<h2 id="mt" style="margin:12px 0 6px;font-family:'Bricolage Grotesque',sans-serif;font-size:32px;line-height:1.05;padding-right:50px"></h2>
+<p id="ms" style="margin:0 0 18px;color:#4338CA"></p>
+<div id="mb"></div>
+<div style="margin-top:22px;padding-top:18px;border-top:2px dashed #DDD6FE;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+<span style="font-weight:500">¿Te gustaría tener esta app con tu marca?</span>
+<a id="mcta" target="_blank" rel="noopener" style="background:#6D28D9;color:#FFFFFF;padding:14px 22px;border-radius:14px;font-weight:700;text-decoration:none;box-shadow:4px 4px 0 #1E1B4B">Lo quiero · WhatsApp</a>
+</div>
+</div>
+</div>
+<style>
+.btn{font:inherit;font-weight:700;border:3px solid #1E1B4B;border-radius:14px;background:#FFFFFF;color:#1E1B4B;padding:10px 16px;cursor:pointer;min-height:44px}
+.btn:hover{background:#ECFCCB}.btn:focus-visible,.demo-open:focus-visible{outline:3px solid #6D28D9;outline-offset:3px}
+.btn.ok{background:#A3E635}.btn.bad{background:#FBCFE8}
+.demo-open{margin-top:auto;align-self:flex-start;font:inherit;font-weight:700;font-size:15px;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;background:#A3E635;color:#1E1B4B;min-height:44px}
+.tile[data-demo]{cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#EDE9FE;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500}
+.post{border:3px solid #1E1B4B;border-radius:12px;aspect-ratio:3/4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;gap:8px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;line-height:1.05}
+.inp{font:inherit;font-size:16px;border:3px solid #1E1B4B;border-radius:12px;padding:10px 12px;min-height:44px}
+.cal td,.cal th{padding:8px 10px;border-bottom:1px solid #EDE9FE;text-align:left;vertical-align:top}.cal th{font-size:13px;color:#4338CA}
+@keyframes fadein{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}.scene{animation:fadein .5s ease}
+@media (max-width:600px){.g3{grid-template-columns:1fr 1fr!important}}
+</style>
+<script>
+{
+const WA='https://wa.me/584249592166?text=';
+const ov=document.getElementById('ov'),mt=document.getElementById('mt'),ms=document.getElementById('ms'),mb=document.getElementById('mb'),cta=document.getElementById('mcta');
+let timer=null,last=null;
+const stop=()=>{if(timer){clearInterval(timer);clearTimeout(timer);timer=null}try{speechSynthesis.cancel()}catch(e){}};
+const close=()=>{stop();ov.hidden=true;document.body.style.overflow='';if(last)last.focus()};
+document.getElementById('mx').onclick=close;
+ov.addEventListener('click',e=>{if(e.target===ov)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)close()});
+
+const D={
+juegos:{t:'Fábrica de juegos',s:'La IA creó esta trivia a partir de la idea «preguntas de Venezuela para 5.º grado». ¡Juégala!',run(){
+const Q=[['¿Cuál es la capital de Venezuela?',['Maracaibo','Caracas','Valencia'],1],['¿Cuál es el árbol nacional de Venezuela?',['El Araguaney','El Samán','La Ceiba'],0],['¿Cuál es el salto de agua más alto del mundo?',['Cataratas del Niágara','Salto Ángel','Cataratas del Iguazú'],1],['¿Cuál es el ave nacional de Venezuela?',['El Turpial','El Cardenal','La Guacamaya'],0]];
+let i=0,p=0;
+const draw=()=>{if(i>=Q.length){mb.innerHTML='<div style="text-align:center;padding:20px;background:#ECFCCB;border-radius:18px"><div style="font-family:Bricolage Grotesque,sans-serif;font-weight:800;font-size:40px">'+p+' / '+Q.length+'</div><p>¡Juego terminado! La IA también puede crear: memoria, sopa de letras, ahorcado, rompecabezas y más.</p><button class="btn" id="again">Jugar otra vez</button></div>';document.getElementById('again').onclick=()=>{i=0;p=0;draw()};return}
+const q=Q[i];mb.innerHTML='<div style="display:flex;justify-content:space-between;font-weight:700;margin-bottom:10px"><span>Pregunta '+(i+1)+' de '+Q.length+'</span><span>Puntos: '+p+'</span></div><div style="height:8px;background:#EDE9FE;border-radius:4px;margin-bottom:16px"><div style="height:8px;border-radius:4px;background:#A3E635;width:'+(i/Q.length*100)+'%"></div></div><h3 style="margin:0 0 14px;font-size:22px">'+q[0]+'</h3><div style="display:grid;gap:10px" id="ops">'+q[1].map((o,k)=>'<button class="btn" data-k="'+k+'" style="text-align:left">'+o+'</button>').join('')+'</div>';
+mb.querySelectorAll('#ops button').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;mb.querySelectorAll('#ops button').forEach(x=>{x.disabled=true;if(+x.dataset.k===q[2])x.classList.add('ok')});if(k===q[2])p++;else b.classList.add('bad');timer=setTimeout(()=>{i++;draw()},1100)})};
+draw()}},
+articulos:{t:'Escritor de artículos',s:'Elige un tema y mira cómo la IA escribe el artículo.',run(){
+const A={'Restaurante':['5 razones para probar nuestro pabellón esta semana','En nuestro restaurante cocinamos como en casa: caraotas negras, carne mechada jugosa, arroz blanco y tajadas bien doradas. Cada plato se prepara al momento con ingredientes frescos del mercado local. Este fin de semana, si vienes en familia, el postre va por la casa. Haz tu pedido por WhatsApp y te lo llevamos caliente a tu puerta.'],'Tarea escolar':['El ciclo del agua explicado fácil','El agua de ríos y mares se calienta con el sol y sube al cielo como vapor: eso es la evaporación. Allá arriba se enfría y forma nubes, que es la condensación. Cuando las nubes pesan mucho, cae la lluvia, llamada precipitación. El agua vuelve a los ríos y al mar, y el ciclo empieza de nuevo. ¡Gracias a este ciclo siempre tenemos agua!'],'Tienda en Instagram':['Nueva colección: comodidad para todo el día','Llegaron las nuevas sandalias para dama en cuatro colores. Son livianas, con plantilla acolchada y perfectas para el trabajo o un paseo. Tallas del 35 al 40. Escríbenos por mensaje directo y te mostramos fotos reales. ¡Las primeras 10 compras llevan envío gratis!']};
+mb.innerHTML='<div class="chips" id="tp" style="margin-bottom:14px">'+Object.keys(A).map(k=>'<button class="btn" data-k="'+k+'">'+k+'</button>').join('')+'</div><article style="background:#FFEDD5;border-radius:18px;padding:20px;min-height:200px"><h3 id="ah" style="margin:0 0 10px;font-family:Bricolage Grotesque,sans-serif;font-size:24px">Elige un tema arriba</h3><p id="ab" style="margin:0;white-space:pre-line"></p></article>';
+const go=k=>{stop();document.getElementById('ah').textContent=A[k][0];const ab=document.getElementById('ab'),txt=A[k][1];let n=0;ab.textContent='';timer=setInterval(()=>{n+=3;ab.textContent=txt.slice(0,n)+(n<txt.length?'▌':'');if(n>=txt.length){clearInterval(timer);timer=null}},25)};
+mb.querySelectorAll('#tp button').forEach(b=>b.onclick=()=>go(b.dataset.k));go('Restaurante')}},
+carteleras:{t:'Creador de carteleras',s:'Modelos que la IA genera listos para imprimir o publicar.',run(){
+const P=[['#ECFCCB','#166534','EFEMÉRIDE','¡Día del Árbol!','Último domingo de mayo','🌳'],['#FCE7F3','#9D174D','PROMOCIÓN','2x1 en pizzas','Solo viernes · 6 a 10 p. m.','🍕'],['#E0F2FE','#075985','ESCUELA','Feria de Ciencias','5.º y 6.º grado · Aula 3','🔬'],['#FEF3C7','#92400E','MENÚ DEL DÍA','Pabellón criollo','$5 · incluye jugo','🍛'],['#EDE9FE','#5B21B6','EVENTO','Navidad en familia','Gaitas · 20 de diciembre','🎄'],['#FFE4E6','#9F1239','AVISO','¡Abrimos los domingos!','8 a. m. a 2 p. m.','🛒']];
+mb.innerHTML='<div class="g3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">'+P.map(p=>'<div class="post" style="background:'+p[0]+';color:'+p[1]+'"><span style="font-family:DM Sans,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em">'+p[2]+'</span><span style="font-size:40px" aria-hidden="true">'+p[5]+'</span><span style="font-size:20px">'+p[3]+'</span><span style="font-family:DM Sans,sans-serif;font-weight:500;font-size:12px">'+p[4]+'</span></div>').join('')+'</div><p style="margin:12px 0 0;font-size:14px;color:#4338CA">Tamaños: carta, A4, historia de Instagram, post cuadrado y cartelera escolar grande.</p>'}},
+videos:{t:'Creador de videos',s:'Mini ejemplo: la IA convierte una idea en escenas con texto, voz y música.',run(){
+const S=[['#1E1B4B','#A3E635','¿Tu negocio pierde clientes por no responder a tiempo?'],['#6D28D9','#FFFFFF','Un robot de WhatsApp responde en 2 segundos'],['#F472B6','#1E1B4B','Toma pedidos, envía precios y agenda citas'],['#A3E635','#1E1B4B','Escríbeme y te lo instalo esta semana']];
+mb.innerHTML='<div style="max-width:300px;margin:0 auto"><div id="stg" style="aspect-ratio:9/16;border-radius:22px;border:4px solid #1E1B4B;overflow:hidden;position:relative"></div><div style="height:8px;background:#EDE9FE;border-radius:4px;margin-top:10px"><div id="vb" style="height:8px;background:#6D28D9;border-radius:4px;width:0"></div></div><div style="display:flex;gap:10px;justify-content:center;margin-top:12px"><button class="btn" id="vp">Pausar</button><button class="btn" id="vr">Repetir</button></div></div>';
+let k=0,on=true;const stg=document.getElementById('stg'),vb=document.getElementById('vb');
+const show=()=>{const s=S[k];stg.innerHTML='<div class="scene" style="position:absolute;inset:0;background:'+s[0]+';color:'+s[1]+';display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-family:Bricolage Grotesque,sans-serif;font-weight:800;font-size:28px;line-height:1.1">'+s[2]+'</div><div style="position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:12px;color:'+s[1]+';opacity:.8">Escena '+(k+1)+' de '+S.length+'</div>';vb.style.width=((k+1)/S.length*100)+'%'};
+const play=()=>{stop();timer=setInterval(()=>{k=(k+1)%S.length;show()},2500)};
+show();play();
+document.getElementById('vp').onclick=e=>{on=!on;e.target.textContent=on?'Pausar':'Reproducir';on?play():stop()};
+document.getElementById('vr').onclick=()=>{k=0;show();if(on)play()}}},
+cuentos:{t:'Cuentos y lecturas para niños',s:'Escribe el nombre del niño y la IA crea un cuento solo para él o ella.',run(){
+mb.innerHTML='<form id="cf" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px"><label style="display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px">Nombre<input class="inp" id="cn" value="Sofía" maxlength="20"></label><label style="display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px">Tema<select class="inp" id="ct"><option>el espacio</option><option>los dinosaurios</option><option>el mar</option></select></label><button class="btn" style="align-self:flex-end;background:#A3E635">Crear cuento</button></form><div id="cs"></div>';
+const T={'el espacio':['un cohete de cartón','la Luna','una estrella pequeñita que había perdido su brillo'],'los dinosaurios':['una máquina del tiempo','un valle lleno de helechos gigantes','un bebé triceratops que no encontraba a su mamá'],'el mar':['un submarino amarillo','un arrecife de colores','una tortuga que no sabía nadar']};
+const make=()=>{stop();const n=(document.getElementById('cn').value.trim()||'Sofía').replace(/[<>&"']/g,''),t=T[document.getElementById('ct').value];
+const story=n+' encontró '+t[0]+' en el patio de su casa. Se subió, contó hasta tres y ¡zuuum! Llegó a '+t[1]+'. Allí conoció a '+t[2]+'. '+n+' pensó un momento y dijo: «¡Yo te ayudo!». Juntos lo intentaron muchas veces, sin rendirse, hasta que lo lograron. Esa noche, '+n+' volvió a casa feliz, porque aprendió que ayudar a otros es la mejor aventura.';
+document.getElementById('cs').innerHTML='<article style="background:#ECFCCB;border-radius:18px;padding:20px"><h3 style="margin:0 0 8px;font-family:Bricolage Grotesque,sans-serif;font-size:24px">La gran aventura de '+n+'</h3><p style="margin:0 0 12px;font-size:17px">'+story+'</p><button class="btn" id="cl">🔊 Escuchar cuento</button></article><div style="margin-top:14px;background:#F5F3FF;border-radius:18px;padding:16px"><strong>Preguntas de comprensión</strong><ol style="margin:8px 0 0;padding-left:20px"><li>¿Qué encontró '+n+' en el patio?</li><li>¿A quién ayudó en su aventura?</li><li>¿Qué aprendió al final?</li></ol></div>';
+document.getElementById('cl').onclick=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(story);u.lang='es-ES';u.rate=.95;speechSynthesis.speak(u)}catch(e){}}};
+document.getElementById('cf').onsubmit=e=>{e.preventDefault();make()};make()}},
+tiktok:{t:'TikTok en piloto automático',s:'Así queda tu semana de contenido: la IA escribe el guion, crea el video y lo programa.',run(){
+const W=[['Lun','7:00 p. m.','Antes y después: factura a mano vs. en 1 clic'],['Mar','12:30 p. m.','3 errores que hacen perder clientes por WhatsApp'],['Mié','7:00 p. m.','Mi robot atiende una bodega por un día'],['Jue','6:00 p. m.','Fórmula de Excel para la tasa del día'],['Vie','8:00 p. m.','Pregúntale al robot: respondo sus dudas'],['Sáb','11:00 a. m.','Tutorial corto: tu primer flujo en n8n'],['Dom','5:00 p. m.','Resumen de la semana y aviso del curso']];
+mb.innerHTML='<div style="overflow-x:auto"><table class="cal" style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr><th>Día</th><th>Hora</th><th>Video</th><th>Estado</th></tr></thead><tbody>'+W.map((w,i)=>'<tr><td style="font-weight:700">'+w[0]+'</td><td style="white-space:nowrap">'+w[1]+'</td><td>'+w[2]+'</td><td><span class="chip" style="background:'+(i<2?'#ECFCCB':'#EDE9FE')+';white-space:nowrap">'+(i<2?'✓ Publicado':'Programado')+'</span></td></tr>').join('')+'</tbody></table></div>'}}
+};
+const open=(key,from)=>{const d=D[key];if(!d)return;last=from;stop();mt.textContent=d.t;ms.textContent=d.s;cta.href=WA+encodeURIComponent('Hola Anggie, vi el ejemplo de «'+d.t+'» en tu página y me interesa.');ov.hidden=false;ov.style.display='flex';document.body.style.overflow='hidden';d.run();document.getElementById('mx').focus()};
+document.querySelectorAll('.tile[data-demo]').forEach(t=>{t.addEventListener('click',e=>{if(e.target.closest('a'))return;open(t.dataset.demo,t.querySelector('.demo-open'))})});
+const o=new MutationObserver(()=>{if(ov.hidden)ov.style.display='none'});o.observe(ov,{attributes:true,attributeFilter:['hidden']});ov.style.display='none';
+}
+</script>
+
+</body>
+</html>
